@@ -1,0 +1,1095 @@
+#EXTM3U
+# Lista personalizada: canales regionales, cable, deportes, infantiles y TV hispana.
+# HD/UHD es prioridad según etiquetas del nombre; no se validó la resolución ni reproducción en vivo.
+
+# --- 🇳🇮 Nicaragua ---
+#EXTINF:-1 tvg-id="canal-vos-tv-fhd" tvg-logo="https://logo.m3uassets.com/canalv.png" group-title="🇳🇮 Nicaragua",Canal Vos TV FHD
+http://iptvgo.cc/live/Will1/Will1/688753.m3u8
+#EXTINF:-1 tvg-id="cootel-fhd" tvg-logo="https://pbs.twimg.com/profile_images/1413772637067689984/QQS6mBuR_400x400.jpg" group-title="🇳🇮 Nicaragua",Cootel FHD
+http://iptvgo.cc/live/Will1/Will1/688754.m3u8
+#EXTINF:-1 tvg-id="canal-10-hd" tvg-logo="https://logo.m3uassets.com/canal10.png" group-title="🇳🇮 Nicaragua",Canal 10 HD
+http://iptvgo.cc/live/Will1/Will1/688766.m3u8
+#EXTINF:-1 tvg-id="canal-11-hd" tvg-logo="https://logo.m3uassets.com/canal11.png" group-title="🇳🇮 Nicaragua",Canal 11 HD
+http://iptvgo.cc/live/Will1/Will1/688760.m3u8
+#EXTINF:-1 tvg-id="canal-12-hd" tvg-logo="https://logo.m3uassets.com/canal12.png" group-title="🇳🇮 Nicaragua",Canal 12 HD
+http://iptvgo.cc/live/Will1/Will1/688761.m3u8
+#EXTINF:-1 tvg-id="canal-13-hd" tvg-logo="https://logo.m3uassets.com/canal13.png" group-title="🇳🇮 Nicaragua",Canal 13 HD
+http://iptvgo.cc/live/Will1/Will1/688762.m3u8
+#EXTINF:-1 tvg-id="canal-14-hd" tvg-logo="" group-title="🇳🇮 Nicaragua",Canal 14 HD
+http://iptvgo.cc/live/Will1/Will1/688756.m3u8
+#EXTINF:-1 tvg-id="canal-2-hd" tvg-logo="https://logo.m3uassets.com/canal2.png" group-title="🇳🇮 Nicaragua",Canal 2 HD
+http://iptvgo.cc/live/Will1/Will1/688765.m3u8
+#EXTINF:-1 tvg-id="canal-20-wtv-hd" tvg-logo="https://logo.m3uassets.com/wtvcanal20.png" group-title="🇳🇮 Nicaragua",Canal 20 WTV HD
+http://iptvgo.cc/live/Will1/Will1/688755.m3u8
+#EXTINF:-1 tvg-id="canal-4-hd" tvg-logo="https://logo.m3uassets.com/canal4.png" group-title="🇳🇮 Nicaragua",Canal 4 HD
+http://iptvgo.cc/live/Will1/Will1/688757.m3u8
+#EXTINF:-1 tvg-id="canal-6-hd" tvg-logo="https://logo.m3uassets.com/canal6.png" group-title="🇳🇮 Nicaragua",Canal 6 HD
+http://iptvgo.cc/live/Will1/Will1/688758.m3u8
+#EXTINF:-1 tvg-id="canal-8-hd" tvg-logo="https://logo.m3uassets.com/canal8.png" group-title="🇳🇮 Nicaragua",Canal 8 HD
+http://iptvgo.cc/live/Will1/Will1/688764.m3u8
+#EXTINF:-1 tvg-id="canal-cdn23-hd" tvg-logo="https://logo.m3uassets.com/canalc.png" group-title="🇳🇮 Nicaragua",Canal CDN23 HD
+http://iptvgo.cc/live/Will1/Will1/688763.m3u8
+#EXTINF:-1 tvg-id="canal-la-rock-22-hd" tvg-logo="https://www.vostv.com.ni/static/images/logo-footer.png" group-title="🇳🇮 Nicaragua",CANAL La Rock 22 HD
+http://iptvgo.cc/live/Will1/Will1/688759.m3u8
+#EXTINF:-1 tvg-id="ni-canal-10-hd" tvg-logo="" group-title="🇳🇮 Nicaragua",NI Canal 10 HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1076.m3u8
+#EXTINF:-1 tvg-id="ni-canal-2" tvg-logo="" group-title="🇳🇮 Nicaragua",NI Canal 2
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1075.m3u8
+
+# --- 🇨🇷 Costa Rica ---
+#EXTINF:-1 tvg-id="teletica-7-fhd" tvg-logo="https://logo.m3uassets.com/teletica7.png" group-title="🇨🇷 Costa Rica",Teletica 7 FHD
+http://iptvgo.cc/live/Will1/Will1/688550.m3u8
+#EXTINF:-1 tvg-id="vm-latino-tv-hd" tvg-logo="https://photos.live-tv-channels.org/tv-logo/cr-canal-vm-latino-5393.jpg" group-title="🇨🇷 Costa Rica",VM Latino TV HD
+http://iptvgo.cc/live/Will1/Will1/688529.m3u8
+#EXTINF:-1 tvg-id="telesur-cr-hd" tvg-logo="https://logo.m3uassets.com/telesur.png" group-title="🇨🇷 Costa Rica",Telesur CR HD
+http://iptvgo.cc/live/Will1/Will1/688538.m3u8
+#EXTINF:-1 tvg-id="caribe-tv-cr-hd" tvg-logo="https://logo.m3uassets.com/canalcaribe.png" group-title="🇨🇷 Costa Rica",Caribe TV CR HD
+http://iptvgo.cc/live/Will1/Will1/688551.m3u8
+#EXTINF:-1 tvg-id="colosal-tv-hd" tvg-logo="https://logo.m3uassets.com/colosaltv.png" group-title="🇨🇷 Costa Rica",Colosal TV HD
+http://iptvgo.cc/live/Will1/Will1/688531.m3u8
+#EXTINF:-1 tvg-id="agrotendencia-hd" tvg-logo="https://logo.m3uassets.com/agrotendenciatv.png" group-title="🇨🇷 Costa Rica",Agrotendencia HD
+http://iptvgo.cc/live/Will1/Will1/688524.m3u8
+#EXTINF:-1 tvg-id="antena-6-hd" tvg-logo="https://logo.m3uassets.com/antena.png" group-title="🇨🇷 Costa Rica",Antena 6 HD
+http://iptvgo.cc/live/Will1/Will1/688536.m3u8
+#EXTINF:-1 tvg-id="canal-1-hd" tvg-logo="https://logo.m3uassets.com/canal1.png" group-title="🇨🇷 Costa Rica",Canal 1 HD
+http://iptvgo.cc/live/Will1/Will1/688518.m3u8
+#EXTINF:-1 tvg-id="canal-14-tv-norte-hd" tvg-logo="https://www.tvn14.com/wp-content/uploads/2020/12/tvn_14.png" group-title="🇨🇷 Costa Rica",Canal 14 TV Norte HD
+http://iptvgo.cc/live/Will1/Will1/688534.m3u8
+#EXTINF:-1 tvg-id="canal-14-tvn-hd" tvg-logo="https://www.tvn14.com/wp-content/uploads/2020/12/tvn_14.png" group-title="🇨🇷 Costa Rica",Canal 14 TVN HD
+http://iptvgo.cc/live/Will1/Will1/688535.m3u8
+#EXTINF:-1 tvg-id="canal-15-ucr-hd" tvg-logo="https://logo.m3uassets.com/canal15ucr.png" group-title="🇨🇷 Costa Rica",Canal 15 UCR HD
+http://iptvgo.cc/live/Will1/Will1/688541.m3u8
+#EXTINF:-1 tvg-id="canal-2-cdr-hd" tvg-logo="https://logo.m3uassets.com/canal2.png" group-title="🇨🇷 Costa Rica",Canal 2 CDR HD
+http://iptvgo.cc/live/Will1/Will1/688523.m3u8
+#EXTINF:-1 tvg-id="canal-38-tv-hd" tvg-logo="https://logo.m3uassets.com/canal38.png" group-title="🇨🇷 Costa Rica",Canal 38 TV HD
+http://iptvgo.cc/live/Will1/Will1/688528.m3u8
+#EXTINF:-1 tvg-id="canal-54-urbano-hd" tvg-logo="https://logo.m3uassets.com/canal54.png" group-title="🇨🇷 Costa Rica",Canal 54 Urbano HD
+http://iptvgo.cc/live/Will1/Will1/688521.m3u8
+#EXTINF:-1 tvg-id="canal-6-repretel-hd" tvg-logo="https://logo.m3uassets.com/repretel6.png" group-title="🇨🇷 Costa Rica",Canal 6 Repretel HD
+http://iptvgo.cc/live/Will1/Will1/688557.m3u8
+#EXTINF:-1 tvg-id="canal-88stereo-hd" tvg-logo="https://logo.m3uassets.com/canal88stereo.png" group-title="🇨🇷 Costa Rica",Canal 88STEREO HD
+http://iptvgo.cc/live/Will1/Will1/688526.m3u8
+#EXTINF:-1 tvg-id="canal-extra-cr-hd" tvg-logo="https://logo.m3uassets.com/canal+xtra.png" group-title="🇨🇷 Costa Rica",Canal Extra CR HD
+http://iptvgo.cc/live/Will1/Will1/688542.m3u8
+#EXTINF:-1 tvg-id="canal-extrema-tv-hd" tvg-logo="https://logo.m3uassets.com/canalextremaduratv.png" group-title="🇨🇷 Costa Rica",Canal Extrema TV HD
+http://iptvgo.cc/live/Will1/Will1/688540.m3u8
+#EXTINF:-1 tvg-id="canal-san-jose-hd" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2018/07/san-jose-tv-costa-rica.png" group-title="🇨🇷 Costa Rica",Canal SAN José HD
+http://iptvgo.cc/live/Will1/Will1/688527.m3u8
+#EXTINF:-1 tvg-id="cr-futv-hd" tvg-logo="" group-title="🇨🇷 Costa Rica",CR Futv HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1074.m3u8
+#EXTINF:-1 tvg-id="futv-gritalo-hd" tvg-logo="https://1.bp.blogspot.com/-fuiNMHxxBa8/Xj9K4sAvkaI/AAAAAAAANKs/JK__aGQCmXoUM-NLaoTKQoi9rl95olQCwCLcBGAsYHQ/s640/futv.png" group-title="🇨🇷 Costa Rica",Futv Gritalo HD
+http://iptvgo.cc/live/Will1/Will1/688533.m3u8
+#EXTINF:-1 tvg-id="la-mega-tvr-hd" tvg-logo="https://logo.m3uassets.com/megatv.png" group-title="🇨🇷 Costa Rica",LA Mega TVR HD
+http://iptvgo.cc/live/Will1/Will1/688544.m3u8
+#EXTINF:-1 tvg-id="la-x-ticavision-hd" tvg-logo="https://lax.fm/nacho/assets/images/la-x-logo.png" group-title="🇨🇷 Costa Rica",La X Ticavisión HD
+http://iptvgo.cc/live/Will1/Will1/688532.m3u8
+#EXTINF:-1 tvg-id="multimedios-canal-6-hd" tvg-logo="https://logo.m3uassets.com/multimedios.png" group-title="🇨🇷 Costa Rica",Multimedios Canal 6 HD
+http://iptvgo.cc/live/Will1/Will1/688547.m3u8
+#EXTINF:-1 tvg-id="multimedios-canal-8-hd" tvg-logo="https://logo.m3uassets.com/multimedios.png" group-title="🇨🇷 Costa Rica",Multimedios Canal 8 HD
+http://iptvgo.cc/live/Will1/Will1/688539.m3u8
+#EXTINF:-1 tvg-id="multimedios-hd" tvg-logo="https://logo.m3uassets.com/multimedios.png" group-title="🇨🇷 Costa Rica",Multimedios HD
+http://iptvgo.cc/live/Will1/Will1/688548.m3u8
+#EXTINF:-1 tvg-id="repretel-11-hd" tvg-logo="https://logo.m3uassets.com/repretel11.png" group-title="🇨🇷 Costa Rica",Repretel 11 HD
+http://iptvgo.cc/live/Will1/Will1/688558.m3u8
+#EXTINF:-1 tvg-id="repretel-4-hd" tvg-logo="https://logo.m3uassets.com/repretel4.png" group-title="🇨🇷 Costa Rica",Repretel 4 HD
+http://iptvgo.cc/live/Will1/Will1/688556.m3u8
+#EXTINF:-1 tvg-id="santa-cruz-tv-hd" tvg-logo="https://logo.m3uassets.com/tvsantacruz.png" group-title="🇨🇷 Costa Rica",Santa Cruz Tv HD
+http://iptvgo.cc/live/Will1/Will1/688555.m3u8
+#EXTINF:-1 tvg-id="sinart-13-hd" tvg-logo="https://logo.m3uassets.com/sinart13.png" group-title="🇨🇷 Costa Rica",Sinart 13 HD
+http://iptvgo.cc/live/Will1/Will1/688560.m3u8
+#EXTINF:-1 tvg-id="soy-plancha-tv-hd" tvg-logo="https://soyplancha.tv/wp-content/uploads/2023/03/cropped-SOY-PLANCHA-LOGO-TV-2019.png" group-title="🇨🇷 Costa Rica",SOY Plancha TV HD
+http://iptvgo.cc/live/Will1/Will1/688522.m3u8
+#EXTINF:-1 tvg-id="stv-hd" tvg-logo="https://logo.m3uassets.com/stv.png" group-title="🇨🇷 Costa Rica",STV HD
+http://iptvgo.cc/live/Will1/Will1/688554.m3u8
+#EXTINF:-1 tvg-id="td-2-hd" tvg-logo="https://logo.m3uassets.com/ttd2.png" group-title="🇨🇷 Costa Rica",TD+ 2 HD
+http://iptvgo.cc/live/Will1/Will1/688552.m3u8
+#EXTINF:-1 tvg-id="td-2-opc-b-hd" tvg-logo="https://logo.m3uassets.com/ttd2.png" group-title="🇨🇷 Costa Rica",TD+2 Opc.#B HD
+http://iptvgo.cc/live/Will1/Will1/688516.m3u8
+#EXTINF:-1 tvg-id="telefides-hd" tvg-logo="https://logo.m3uassets.com/telefides.png" group-title="🇨🇷 Costa Rica",Telefides HD
+http://iptvgo.cc/live/Will1/Will1/688517.m3u8
+#EXTINF:-1 tvg-id="telered-hd" tvg-logo="https://logo.m3uassets.com/telered.png" group-title="🇨🇷 Costa Rica",Telered HD
+http://iptvgo.cc/live/Will1/Will1/688549.m3u8
+#EXTINF:-1 tvg-id="teleuno-hd" tvg-logo="https://logo.m3uassets.com/teleuno.png" group-title="🇨🇷 Costa Rica",Teleuno HD
+http://iptvgo.cc/live/Will1/Will1/688553.m3u8
+#EXTINF:-1 tvg-id="ticavision-canal-52-hd" tvg-logo="https://forounivers.com/uploads/monthly_2018_11/large.logo_ticavision.png.9acd16e9068c43e42fafe94726d01da4.png" group-title="🇨🇷 Costa Rica",Ticavision Canal 52 HD
+http://iptvgo.cc/live/Will1/Will1/688537.m3u8
+#EXTINF:-1 tvg-id="tv-santa-cruz-hd" tvg-logo="https://logo.m3uassets.com/tvsantacruz.png" group-title="🇨🇷 Costa Rica",TV Santa Cruz HD
+http://iptvgo.cc/live/Will1/Will1/688543.m3u8
+#EXTINF:-1 tvg-id="zurqui-tv-31-4-hd" tvg-logo="https://www.tps-cr.com/wp-content/uploads/2021/03/Zurqui%CC%81-logo-ORIGINAL-_1080px-2.png" group-title="🇨🇷 Costa Rica",Zurqui TV 31.4 HD
+http://iptvgo.cc/live/Will1/Will1/688519.m3u8
+#EXTINF:-1 tvg-id="canal-38-music-tv-hd" tvg-logo="https://www.canal38cr.com/wp-content/uploads/2019/10/Logo-Nuevo-400.jpg" group-title="🇨🇷 Costa Rica",Canal 38 Music TV HD
+http://iptvgo.cc/live/Will1/Will1/688520.m3u8
+#EXTINF:-1 tvg-id="canal-de-la-musica-hd" tvg-logo="https://logo.m3uassets.com/canallamusica.png" group-title="🇨🇷 Costa Rica",Canal de la Música HD
+http://iptvgo.cc/live/Will1/Will1/688545.m3u8
+#EXTINF:-1 tvg-id="canal-radio-elite-hd" tvg-logo="https://logo.m3uassets.com/radiocanal.png" group-title="🇨🇷 Costa Rica",Canal Radio Elite HD
+http://iptvgo.cc/live/Will1/Will1/688546.m3u8
+#EXTINF:-1 tvg-id="canal-radio-teletica-hd" tvg-logo="https://logo.m3uassets.com/radiocanal.png" group-title="🇨🇷 Costa Rica",Canal Radio Teletica HD
+http://iptvgo.cc/live/Will1/Will1/688525.m3u8
+#EXTINF:-1 tvg-id="vintage-musica-tv-hd" tvg-logo="https://www.qmusica.tv/img/logo_avatar.png" group-title="🇨🇷 Costa Rica",Vintage Musica TV HD
+http://iptvgo.cc/live/Will1/Will1/688515.m3u8
+#EXTINF:-1 tvg-id="enlace-tv-hd" tvg-logo="https://logo.m3uassets.com/enlacetv.png" group-title="🇨🇷 Costa Rica",Enlace TV HD
+http://iptvgo.cc/live/Will1/Will1/688530.m3u8
+#EXTINF:-1 tvg-id="tele-uno" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHteleunocostarica.png" group-title="🇨🇷 Costa Rica",Tele Uno
+https://5eac7b031d945.streamlock.net/TVUNO/TVUNO/chunklist_w1246775036.m3u8
+#EXTINF:-1 tvg-id="cr-teletica" tvg-logo="" group-title="🇨🇷 Costa Rica",CR Teletica
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1073.m3u8
+
+# --- 📺 Cable tradicional ---
+#EXTINF:-1 tvg-id="syfy-mx-uhd" tvg-logo="https://logo.m3uassets.com/syfy.png" group-title="📺 Cable tradicional",Syfy MX UHD
+http://iptvgo.cc/live/Will1/Will1/716661.m3u8
+#EXTINF:-1 tvg-id="goldenuhd" tvg-logo="https://logo.iptveditor.com/golden.png" group-title="📺 Cable tradicional",Goldenuhd
+http://iptvgo.cc/live/Will1/Will1/716790.m3u8
+#EXTINF:-1 tvg-id="el-gourmet-fhd" tvg-logo="https://logo.m3uassets.com/elgourmet.png" group-title="📺 Cable tradicional",EL Gourmet FHD
+http://iptvgo.cc/live/Will1/Will1/716643.m3u8
+#EXTINF:-1 tvg-id="national-geographic-fhd" tvg-logo="https://logo.m3uassets.com/nationalgeographic.png" group-title="📺 Cable tradicional",National Geographic FHD
+http://iptvgo.cc/live/Will1/Will1/716638.m3u8
+#EXTINF:-1 tvg-id="fx-fhd" tvg-logo="https://logo.m3uassets.com/fx.png" group-title="📺 Cable tradicional",FX FHD
+http://iptvgo.cc/live/Will1/Will1/716710.m3u8
+#EXTINF:-1 tvg-id="hbo-family-fhd" tvg-logo="https://logo.m3uassets.com/hbofamily.png" group-title="📺 Cable tradicional",HBO Family FHD
+http://iptvgo.cc/live/Will1/Will1/716701.m3u8
+#EXTINF:-1 tvg-id="hbo-mundi-fhd" tvg-logo="https://logo.m3uassets.com/hbomundi.png" group-title="📺 Cable tradicional",HBO Mundi FHD
+http://iptvgo.cc/live/Will1/Will1/716692.m3u8
+#EXTINF:-1 tvg-id="hbo-plus-fhd" tvg-logo="https://logo.m3uassets.com/hboplus.png" group-title="📺 Cable tradicional",HBO Plus FHD
+http://iptvgo.cc/live/Will1/Will1/716693.m3u8
+#EXTINF:-1 tvg-id="hbo-pop-fhd" tvg-logo="https://www.izzigo.tv/images/repository/176/16975176-LOGO-m.png" group-title="📺 Cable tradicional",HBO POP FHD
+http://iptvgo.cc/live/Will1/Will1/716691.m3u8
+#EXTINF:-1 tvg-id="hbo-signature-fhd" tvg-logo="https://logo.m3uassets.com/hbosignature.png" group-title="📺 Cable tradicional",HBO Signature FHD
+http://iptvgo.cc/live/Will1/Will1/716700.m3u8
+#EXTINF:-1 tvg-id="hbo-xtreme-fhd" tvg-logo="https://logo.m3uassets.com/hboxtreme.png" group-title="📺 Cable tradicional",HBO Xtreme FHD
+http://iptvgo.cc/live/Will1/Will1/716697.m3u8
+#EXTINF:-1 tvg-id="space-fhd" tvg-logo="https://logo.m3uassets.com/space.png" group-title="📺 Cable tradicional",Space FHD
+http://iptvgo.cc/live/Will1/Will1/716665.m3u8
+#EXTINF:-1 tvg-id="tnt-fhd" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="📺 Cable tradicional",TNT FHD
+http://iptvgo.cc/live/Will1/Will1/716658.m3u8
+#EXTINF:-1 tvg-id="tnt-series-fhd" tvg-logo="https://logo.m3uassets.com/tntseries.png" group-title="📺 Cable tradicional",TNT Series FHD
+http://iptvgo.cc/live/Will1/Will1/716655.m3u8
+#EXTINF:-1 tvg-id="discovery-home-health-fhd" tvg-logo="https://logo.m3uassets.com/discoveryhomehealth.png" group-title="📺 Cable tradicional",Discovery Home & Health FHD
+http://iptvgo.cc/live/Will1/Will1/716647.m3u8
+#EXTINF:-1 tvg-id="discovery-science-fhd" tvg-logo="https://logo.m3uassets.com/discoveryscience.png" group-title="📺 Cable tradicional",Discovery Science FHD
+http://iptvgo.cc/live/Will1/Will1/716645.m3u8
+#EXTINF:-1 tvg-id="discovery-theater-fhd" tvg-logo="https://logo.m3uassets.com/discoverytheater.png" group-title="📺 Cable tradicional",Discovery Theater FHD
+http://iptvgo.cc/live/Will1/Will1/716635.m3u8
+#EXTINF:-1 tvg-id="discovery-turbo-fhd" tvg-logo="https://logo.m3uassets.com/discoveryturbo.png" group-title="📺 Cable tradicional",Discovery Turbo FHD
+http://iptvgo.cc/live/Will1/Will1/716634.m3u8
+#EXTINF:-1 tvg-id="discovery-world-fhd" tvg-logo="https://logo.m3uassets.com/discoveryworld.png" group-title="📺 Cable tradicional",Discovery World FHD
+http://iptvgo.cc/live/Will1/Will1/716644.m3u8
+#EXTINF:-1 tvg-id="food-network-fhd" tvg-logo="https://logo.m3uassets.com/foodnetwork.png" group-title="📺 Cable tradicional",Food Network FHD
+http://iptvgo.cc/live/Will1/Will1/716642.m3u8
+#EXTINF:-1 tvg-id="universal-crime-fhd" tvg-logo="https://logo.m3uassets.com/universalcrime.png" group-title="📺 Cable tradicional",Universal Crime FHD
+http://iptvgo.cc/live/Will1/Will1/716652.m3u8
+#EXTINF:-1 tvg-id="universal-reality-fhd" tvg-logo="https://logo.m3uassets.com/universalreality.png" group-title="📺 Cable tradicional",Universal Reality FHD
+http://iptvgo.cc/live/Will1/Will1/716650.m3u8
+#EXTINF:-1 tvg-id="warner-channel-fhd" tvg-logo="https://logo.m3uassets.com/warnerchannel.png" group-title="📺 Cable tradicional",WARNER Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716648.m3u8
+#EXTINF:-1 tvg-id="hbo-fhd" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="📺 Cable tradicional",HBO FHD
+http://iptvgo.cc/live/Will1/Will1/716704.m3u8
+#EXTINF:-1 tvg-id="hbo-2-fhd" tvg-logo="https://logo.m3uassets.com/hbo2.png" group-title="📺 Cable tradicional",HBO 2 FHD
+http://iptvgo.cc/live/Will1/Will1/716702.m3u8
+#EXTINF:-1 tvg-id="canal-sony-one-novelas-mx-fhd" tvg-logo="https://logo.m3uassets.com/canalsony.png" group-title="📺 Cable tradicional",Canal Sony One Novelas MX (FHD)
+http://iptvgo.cc/live/Will1/Will1/716803.m3u8
+#EXTINF:-1 tvg-id="universal-channel-fhd" tvg-logo="https://logo.m3uassets.com/universalchannel.png" group-title="📺 Cable tradicional",Universal Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716653.m3u8
+#EXTINF:-1 tvg-id="universal-comedy-fhd" tvg-logo="https://logo.m3uassets.com/universalcomedy.png" group-title="📺 Cable tradicional",Universal Comedy FHD
+http://iptvgo.cc/live/Will1/Will1/716649.m3u8
+#EXTINF:-1 tvg-id="hbo-mosaico-fhd" tvg-logo="https://www.izzigo.tv/images/repository/929/256929-LOGO-m.png" group-title="📺 Cable tradicional",HBO Mosaico FHD
+http://iptvgo.cc/live/Will1/Will1/716690.m3u8
+#EXTINF:-1 tvg-id="sony-channel-fhd" tvg-logo="https://logo.m3uassets.com/sonychannel.png" group-title="📺 Cable tradicional",Sony Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716669.m3u8
+#EXTINF:-1 tvg-id="sony-movies-fhd" tvg-logo="https://logo.m3uassets.com/sonymovies.png" group-title="📺 Cable tradicional",Sony Movies FHD
+http://iptvgo.cc/live/Will1/Will1/716667.m3u8
+#EXTINF:-1 tvg-id="star-channel-fhd" tvg-logo="https://logo.m3uassets.com/starchannel.png" group-title="📺 Cable tradicional",STAR Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716664.m3u8
+#EXTINF:-1 tvg-id="star-cinema-fhd" tvg-logo="https://logo.m3uassets.com/starcinema.png" group-title="📺 Cable tradicional",Star Cinema FHD
+http://iptvgo.cc/live/Will1/Will1/716663.m3u8
+#EXTINF:-1 tvg-id="tnt-novelas-fhd" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="📺 Cable tradicional",TNT Novelas FHD
+http://iptvgo.cc/live/Will1/Will1/716657.m3u8
+#EXTINF:-1 tvg-id="comedy-central-hd" tvg-logo="https://logo.m3uassets.com/comedycentral.png" group-title="📺 Cable tradicional",Comedy Central HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/220.m3u8
+#EXTINF:-1 tvg-id="amc-hd" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="📺 Cable tradicional",AMC HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/33.m3u8
+#EXTINF:-1 tvg-id="axn-hd" tvg-logo="https://logo.m3uassets.com/axn.png" group-title="📺 Cable tradicional",AXN HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/58.m3u8
+#EXTINF:-1 tvg-id="cinecanal-hd" tvg-logo="https://logo.m3uassets.com/cinecanal.png" group-title="📺 Cable tradicional",Cinecanal HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/188.m3u8
+#EXTINF:-1 tvg-id="cinemax-hd" tvg-logo="https://logo.m3uassets.com/cinemax.png" group-title="📺 Cable tradicional",Cinemax HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/196.m3u8
+#EXTINF:-1 tvg-id="studio-universal-hd" tvg-logo="https://logo.m3uassets.com/studiouniversal.png" group-title="📺 Cable tradicional",Studio Universal HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/848.m3u8
+#EXTINF:-1 tvg-id="mtv-hd" tvg-logo="https://logo.m3uassets.com/mtvlive.png" group-title="📺 Cable tradicional",MTV HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/680.m3u8
+#EXTINF:-1 tvg-id="animal-planet-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/Animal_Planet.png" group-title="📺 Cable tradicional",Animal Planet HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/42.m3u8
+#EXTINF:-1 tvg-id="discovery-channel-hd" tvg-logo="https://logo.m3uassets.com/discoverychannel.png" group-title="📺 Cable tradicional",Discovery Channel HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/251.m3u8
+#EXTINF:-1 tvg-id="history-channel-hd" tvg-logo="https://logo.m3uassets.com/historychannel.png" group-title="📺 Cable tradicional",History Channel HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/560.m3u8
+#EXTINF:-1 tvg-id="investigation-discovery-hd" tvg-logo="https://logo.m3uassets.com/investigationdiscovery.png" group-title="📺 Cable tradicional",Investigation Discovery HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/581.m3u8
+#EXTINF:-1 tvg-id="nat-geo-hd" tvg-logo="https://logo.m3uassets.com/natgeo.png" group-title="📺 Cable tradicional",Nat Geo HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/706.m3u8
+#EXTINF:-1 tvg-id="tntseries-hd" tvg-logo="" group-title="📺 Cable tradicional",TNTSeries HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/933.m3u8
+#EXTINF:-1 tvg-id="axn-white-hd" tvg-logo="" group-title="📺 Cable tradicional",AXN White HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/61.m3u8
+#EXTINF:-1 tvg-id="golden-hd" tvg-logo="https://logo.m3uassets.com/golden.png" group-title="📺 Cable tradicional",Golden HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/494.m3u8
+#EXTINF:-1 tvg-id="hbofamily-hd" tvg-logo="" group-title="📺 Cable tradicional",HBOFamily HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/526.m3u8
+#EXTINF:-1 tvg-id="hboplus-hd" tvg-logo="" group-title="📺 Cable tradicional",HBOPlus HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/534.m3u8
+#EXTINF:-1 tvg-id="hboplus-oeste-hd" tvg-logo="" group-title="📺 Cable tradicional",HBOPlus Oeste HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/536.m3u8
+#EXTINF:-1 tvg-id="hboxtreme-hd" tvg-logo="" group-title="📺 Cable tradicional",HBOXtreme HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/545.m3u8
+#EXTINF:-1 tvg-id="mexico-france-24-hd" tvg-logo="https://logo.m3uassets.com/24.png" group-title="📺 Cable tradicional",Mexico FRANCE 24 HD
+http://iptvgo.cc/live/Will1/Will1/716787.m3u8
+#EXTINF:-1 tvg-id="paramount-network-mx-hd" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="📺 Cable tradicional",Paramount Network MX HD
+http://iptvgo.cc/live/Will1/Will1/716705.m3u8
+#EXTINF:-1 tvg-id="amc-series-hd" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="📺 Cable tradicional",AMC Series HD
+http://iptvgo.cc/live/Will1/Will1/716726.m3u8
+#EXTINF:-1 tvg-id="golden-edge-hd" tvg-logo="https://logo.m3uassets.com/goldenedge.png" group-title="📺 Cable tradicional",Golden Edge HD
+http://iptvgo.cc/live/Will1/Will1/716792.m3u8
+#EXTINF:-1 tvg-id="golden-plus-hd" tvg-logo="https://logo.m3uassets.com/goldenplus.png" group-title="📺 Cable tradicional",Golden Plus HD
+http://iptvgo.cc/live/Will1/Will1/716673.m3u8
+#EXTINF:-1 tvg-id="axn-es-hd" tvg-logo="https://logo.m3uassets.com/axn.png" group-title="📺 Cable tradicional",AXN ES HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/59.m3u8
+#EXTINF:-1 tvg-id="food-network-latino" tvg-logo="https://logo.m3uassets.com/foodnetwork.png" group-title="📺 Cable tradicional",Food Network Latino
+http://iptvgo.cc/live/Will1/Will1/303617.m3u8
+#EXTINF:-1 tvg-id="tlc" tvg-logo="https://logo.m3uassets.com/tlc.png" group-title="📺 Cable tradicional",TLC
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/911.m3u8
+#EXTINF:-1 tvg-id="lifetime" tvg-logo="https://logo.m3uassets.com/lifetime.png" group-title="📺 Cable tradicional",Lifetime
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/615.m3u8
+#EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://logo.m3uassets.com/natgeowild.png" group-title="📺 Cable tradicional",Nat Geo Wild
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/709.m3u8
+#EXTINF:-1 tvg-id="cnn-espanol" tvg-logo="https://logo.m3uassets.com/cnnespanol.png" group-title="📺 Cable tradicional",CNN Espanol
+http://iptvgo.cc/live/Will1/Will1/671091.m3u8
+#EXTINF:-1 tvg-id="latin-comedy-central-en-espanol" tvg-logo="https://logo.m3uassets.com/comedycentralenespanol.png" group-title="📺 Cable tradicional",Latin Comedy Central en español
+http://iptvgo.cc/live/Will1/Will1/707028.m3u8
+#EXTINF:-1 tvg-id="latin-amc-en-espanol" tvg-logo="https://logo.m3uassets.com/amcenespanol.png" group-title="📺 Cable tradicional",Latin AMC en español
+http://iptvgo.cc/live/Will1/Will1/707033.m3u8
+#EXTINF:-1 tvg-id="latin-mtv-en-espanol" tvg-logo="https://logo.m3uassets.com/mtvenespanol.png" group-title="📺 Cable tradicional",Latin MTV en español
+http://iptvgo.cc/live/Will1/Will1/707030.m3u8
+#EXTINF:-1 tvg-id="tntnovelas" tvg-logo="" group-title="📺 Cable tradicional",TNTNovelas
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1176.m3u8
+#EXTINF:-1 tvg-id="golden-premier-1" tvg-logo="https://logo.m3uassets.com/goldenpremier.png" group-title="📺 Cable tradicional",Golden Premier 1
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/500.m3u8
+#EXTINF:-1 tvg-id="golden-premier-2" tvg-logo="https://logo.m3uassets.com/goldenpremier.png" group-title="📺 Cable tradicional",Golden Premier 2
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/502.m3u8
+#EXTINF:-1 tvg-id="hbomundi" tvg-logo="" group-title="📺 Cable tradicional",HBOMundi
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1101.m3u8
+#EXTINF:-1 tvg-id="hbopop" tvg-logo="" group-title="📺 Cable tradicional",HBOPop
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/538.m3u8
+#EXTINF:-1 tvg-id="discovery-civilization" tvg-logo="" group-title="📺 Cable tradicional",Discovery Civilization
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/252.m3u8
+#EXTINF:-1 tvg-id="latin-history-en-espanol" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/History_en_Espa%C3%B1ol_Logo.svg" group-title="📺 Cable tradicional",Latin History en ESPANOL
+http://iptvgo.cc/live/Will1/Will1/267603.m3u8
+#EXTINF:-1 tvg-id="canal-sony" tvg-logo="https://logo.m3uassets.com/canalsony.png" group-title="📺 Cable tradicional",Canal Sony
+http://iptvgo.cc/live/Will1/Will1/303904.m3u8
+#EXTINF:-1 tvg-id="cvmtv" tvg-logo="https://logo.m3uassets.com/cvmtv.png" group-title="📺 Cable tradicional",Cvmtv
+http://iptvgo.cc/live/Will1/Will1/303887.m3u8
+#EXTINF:-1 tvg-id="fxm" tvg-logo="https://logo.m3uassets.com/fxm.png" group-title="📺 Cable tradicional",FXM
+http://iptvgo.cc/live/Will1/Will1/303861.m3u8
+#EXTINF:-1 tvg-id="hgtv" tvg-logo="https://logo.m3uassets.com/hgtv.png" group-title="📺 Cable tradicional",HGTV
+http://iptvgo.cc/live/Will1/Will1/304054.m3u8
+#EXTINF:-1 tvg-id="mtmtv" tvg-logo="https://logo.m3uassets.com/mtmtv.png" group-title="📺 Cable tradicional",Mtmtv
+http://iptvgo.cc/live/Will1/Will1/303828.m3u8
+#EXTINF:-1 tvg-id="mtv2" tvg-logo="https://logo.m3uassets.com/tvcarib.png" group-title="📺 Cable tradicional",MTV2
+http://iptvgo.cc/live/Will1/Will1/303827.m3u8
+#EXTINF:-1 tvg-id="paramount-network" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="📺 Cable tradicional",Paramount Network
+http://iptvgo.cc/live/Will1/Will1/303815.m3u8
+#EXTINF:-1 tvg-id="sony-entertainment-tv" tvg-logo="https://logo.m3uassets.com/sonyentertainmenttv.png" group-title="📺 Cable tradicional",Sony Entertainment TV
+http://iptvgo.cc/live/Will1/Will1/304072.m3u8
+#EXTINF:-1 tvg-id="syfy" tvg-logo="https://logo.m3uassets.com/osnsyfy.png" group-title="📺 Cable tradicional",SYFY
+http://iptvgo.cc/live/Will1/Will1/303798.m3u8
+#EXTINF:-1 tvg-id="tnti" tvg-logo="https://logo.iptveditor.com/tnt.png" group-title="📺 Cable tradicional",TNTI
+http://iptvgo.cc/live/Will1/Will1/303505.m3u8
+#EXTINF:-1 tvg-id="warner" tvg-logo="https://logo.m3uassets.com/warner.png" group-title="📺 Cable tradicional",Warner
+http://iptvgo.cc/live/Will1/Will1/303777.m3u8
+#EXTINF:-1 tvg-id="warner-brothers" tvg-logo="https://logo.m3uassets.com/warnerbrothers70s.png" group-title="📺 Cable tradicional",Warner Brothers
+http://iptvgo.cc/live/Will1/Will1/304035.m3u8
+#EXTINF:-1 tvg-id="a-e" tvg-logo="https://logo.m3uassets.com/ae.png" group-title="📺 Cable tradicional",A&E
+http://iptvgo.cc/live/Will1/Will1/303700.m3u8
+#EXTINF:-1 tvg-id="a-e-la" tvg-logo="CAR: A&E" group-title="📺 Cable tradicional",A&E LA
+http://iptvgo.cc/live/Will1/Will1/303699.m3u8
+#EXTINF:-1 tvg-id="hbo-carib" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="📺 Cable tradicional",HBO Carib
+http://iptvgo.cc/live/Will1/Will1/303604.m3u8
+#EXTINF:-1 tvg-id="hbo-caribbean" tvg-logo="https://logo.m3uassets.com/hbomundicaribbean.png" group-title="📺 Cable tradicional",HBO Caribbean
+http://iptvgo.cc/live/Will1/Will1/280193.m3u8
+#EXTINF:-1 tvg-id="hbo-east" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="📺 Cable tradicional",HBO East
+http://iptvgo.cc/live/Will1/Will1/303857.m3u8
+#EXTINF:-1 tvg-id="hbo-munla" tvg-logo="" group-title="📺 Cable tradicional",HBO Munla
+http://iptvgo.cc/live/Will1/Will1/303600.m3u8
+#EXTINF:-1 tvg-id="hbo-west" tvg-logo="https://logo.m3uassets.com/hbowest.png" group-title="📺 Cable tradicional",HBO West
+http://iptvgo.cc/live/Will1/Will1/303856.m3u8
+#EXTINF:-1 tvg-id="hbo2" tvg-logo="https://logo.m3uassets.com/hbo2.png" group-title="📺 Cable tradicional",HBO2
+http://iptvgo.cc/live/Will1/Will1/303855.m3u8
+#EXTINF:-1 tvg-id="lifetime-movie-network" tvg-logo="https://logo.m3uassets.com/lifetimemovienetwork.png" group-title="📺 Cable tradicional",Lifetime Movie Network
+http://iptvgo.cc/live/Will1/Will1/303992.m3u8
+#EXTINF:-1 tvg-id="lifetime-movies" tvg-logo="https://logo.m3uassets.com/lifetimemovies.png" group-title="📺 Cable tradicional",Lifetime Movies
+http://iptvgo.cc/live/Will1/Will1/303836.m3u8
+#EXTINF:-1 tvg-id="lifetime-network" tvg-logo="https://logo.m3uassets.com/lifetimenetwork.png" group-title="📺 Cable tradicional",Lifetime Network
+http://iptvgo.cc/live/Will1/Will1/303982.m3u8
+#EXTINF:-1 tvg-id="lifetime-real-women" tvg-logo="https://logo.m3uassets.com/lifetimerealwomen.png" group-title="📺 Cable tradicional",Lifetime Real Women
+http://iptvgo.cc/live/Will1/Will1/303998.m3u8
+#EXTINF:-1 tvg-id="lifetimela" tvg-logo="https://logo.m3uassets.com/lifetime.png" group-title="📺 Cable tradicional",LifetimeLA
+http://iptvgo.cc/live/Will1/Will1/303573.m3u8
+#EXTINF:-1 tvg-id="mtv-hits" tvg-logo="https://logo.m3uassets.com/mtvhits.png" group-title="📺 Cable tradicional",MTV Hits
+http://iptvgo.cc/live/Will1/Will1/303562.m3u8
+#EXTINF:-1 tvg-id="mtv-live" tvg-logo="https://logo.m3uassets.com/mtvlive.png" group-title="📺 Cable tradicional",MTV Live
+http://iptvgo.cc/live/Will1/Will1/303826.m3u8
+#EXTINF:-1 tvg-id="animal-planet-latin" tvg-logo="https://logo.m3uassets.com/animalplanetlat.png" group-title="📺 Cable tradicional",Animal Planet Latin
+http://iptvgo.cc/live/Will1/Will1/303769.m3u8
+#EXTINF:-1 tvg-id="history" tvg-logo="https://logo.m3uassets.com/history.png" group-title="📺 Cable tradicional",History
+http://iptvgo.cc/live/Will1/Will1/303851.m3u8
+#EXTINF:-1 tvg-id="travel-channel" tvg-logo="https://logo.m3uassets.com/travelchannel.png" group-title="📺 Cable tradicional",Travel Channel
+http://iptvgo.cc/live/Will1/Will1/304024.m3u8
+#EXTINF:-1 tvg-id="cinemax-latino" tvg-logo="https://logo.m3uassets.com/cinemax.png" group-title="📺 Cable tradicional",Cinemax Latino
+http://iptvgo.cc/live/Will1/Will1/3160.m3u8
+#EXTINF:-1 tvg-id="cinecanal" tvg-logo="https://logo.m3uassets.com/cinecanal.png" group-title="📺 Cable tradicional",Cinecanal \
+http://iptvgo.cc/live/Will1/Will1/716719.m3u8
+#EXTINF:-1 tvg-id="film-arts" tvg-logo="https://logo.m3uassets.com/filmarts.png" group-title="📺 Cable tradicional",Film & Arts
+http://iptvgo.cc/live/Will1/Will1/716711.m3u8
+#EXTINF:-1 tvg-id="fx-mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/FXM_Logo.svg/1280px-FXM_Logo.svg.png" group-title="📺 Cable tradicional",FX MX
+http://iptvgo.cc/live/Will1/Will1/716595.m3u8
+#EXTINF:-1 tvg-id="history-channel-mx" tvg-logo="https://logo.m3uassets.com/historychannel.png" group-title="📺 Cable tradicional",History Channel MX
+http://iptvgo.cc/live/Will1/Will1/716631.m3u8
+#EXTINF:-1 tvg-id="discovery-channel-arg" tvg-logo="https://logo.m3uassets.com/discoverychannel.png" group-title="📺 Cable tradicional",Discovery Channel (ARG)
+http://iptvgo.cc/live/Will1/Will1/670979.m3u8
+#EXTINF:-1 tvg-id="history-warfare" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA600001C3_20260421T140846SQUARE.png" group-title="📺 Cable tradicional",History & Warfare
+http://iptvgo.cc/live/Will1/Will1/829307.m3u8
+#EXTINF:-1 tvg-id="imagen-universal-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/cine/CHimagenuniversaltv.png" group-title="📺 Cable tradicional",Imagen Universal TV
+https://imagenuniversaltv.net/p/3771/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="universal-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/cine/CHuniversaltv.png" group-title="📺 Cable tradicional",Universal TV
+http://45.70.168.162:12316/play/a005/index.m3u8
+#EXTINF:-1 tvg-id="history-2" tvg-logo="https://logo.m3uassets.com/history2.png" group-title="📺 Cable tradicional",History 2
+http://iptvgo.cc/live/Will1/Will1/671038.m3u8
+#EXTINF:-1 tvg-id="latin-nat-geo-mundo" tvg-logo="https://p1.hiclipart.com/preview/323/20/6/tv-channel-icons-pack-nat-geo-mundo-color-png-icon.jpg" group-title="📺 Cable tradicional",Latin Nat Geo Mundo
+http://iptvgo.cc/live/Will1/Will1/3207.m3u8
+
+# --- ⚽ Deportes ---
+#EXTINF:-1 tvg-id="espn-deportes-uhd" tvg-logo="https://logo.m3uassets.com/espndeportes.png" group-title="⚽ Deportes",ESPN Deportes UHD
+http://iptvgo.cc/live/Will1/Will1/725344.m3u8
+#EXTINF:-1 tvg-id="espn-uhd" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="⚽ Deportes",ESPN UHD
+http://iptvgo.cc/live/Will1/Will1/725353.m3u8
+#EXTINF:-1 tvg-id="espn-2-uhd" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="⚽ Deportes",ESPN 2 UHD
+http://iptvgo.cc/live/Will1/Will1/725351.m3u8
+#EXTINF:-1 tvg-id="espn-3-uhd" tvg-logo="https://logo.m3uassets.com/espn3.png" group-title="⚽ Deportes",ESPN 3 UHD
+http://iptvgo.cc/live/Will1/Will1/725349.m3u8
+#EXTINF:-1 tvg-id="fox-sports-1-uhd" tvg-logo="https://logo.m3uassets.com/foxsports1lam.png" group-title="⚽ Deportes",Fox Sports 1 UHD
+http://iptvgo.cc/live/Will1/Will1/725361.m3u8
+#EXTINF:-1 tvg-id="fox-sports-2-uhd" tvg-logo="https://logo.m3uassets.com/foxsports2lam.png" group-title="⚽ Deportes",FOX Sports 2 UHD
+http://iptvgo.cc/live/Will1/Will1/725359.m3u8
+#EXTINF:-1 tvg-id="fox-sports-3-uhd" tvg-logo="https://logo.m3uassets.com/foxsports3lam.png" group-title="⚽ Deportes",Fox Sports 3 UHD
+http://iptvgo.cc/live/Will1/Will1/725357.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-uhd" tvg-logo="https://logo.m3uassets.com/tntsports.png" group-title="⚽ Deportes",TNT Sports UHD
+http://iptvgo.cc/live/Will1/Will1/725343.m3u8
+#EXTINF:-1 tvg-id="bein-sport-xtra-4k" tvg-logo="https://logo.m3uassets.com/beinsportsxtra.png" group-title="⚽ Deportes",Bein Sport Xtra 4K
+http://iptvgo.cc/live/Will1/Will1/725319.m3u8
+#EXTINF:-1 tvg-id="bein-sports-n-uhd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/BeIN_Sports_En_Espa%C3%B1ol.png" group-title="⚽ Deportes",Bein Sports Ñ UHD
+http://iptvgo.cc/live/Will1/Will1/725317.m3u8
+#EXTINF:-1 tvg-id="directv-sport-1-uhd" tvg-logo="https://logo.m3uassets.com/directvsports.png" group-title="⚽ Deportes",DirecTV Sport 1 UHD
+http://iptvgo.cc/live/Will1/Will1/725341.m3u8
+#EXTINF:-1 tvg-id="directv-sport-2-uhd" tvg-logo="https://logo.m3uassets.com/directvsport2.png" group-title="⚽ Deportes",DirecTV Sport 2 UHD
+http://iptvgo.cc/live/Will1/Will1/725340.m3u8
+#EXTINF:-1 tvg-id="directv-sport-uhd" tvg-logo="https://logo.m3uassets.com/directvsports.png" group-title="⚽ Deportes",DirecTV Sport UHD
+http://iptvgo.cc/live/Will1/Will1/725339.m3u8
+#EXTINF:-1 tvg-id="espn-u-uhd" tvg-logo="https://logo.m3uassets.com/espnu.png" group-title="⚽ Deportes",ESPN U UHD
+http://iptvgo.cc/live/Will1/Will1/725347.m3u8
+#EXTINF:-1 tvg-id="eurosports-uhd" tvg-logo="https://logo.m3uassets.com/eurosports1.png" group-title="⚽ Deportes",Eurosports UHD
+http://iptvgo.cc/live/Will1/Will1/725297.m3u8
+#EXTINF:-1 tvg-id="setanta-sports-uhd" tvg-logo="https://logo.m3uassets.com/setantasports.png" group-title="⚽ Deportes",Setanta Sports + (UHD)
+http://iptvgo.cc/live/Will1/Will1/725281.m3u8
+#EXTINF:-1 tvg-id="setanta-sports-2-uhd" tvg-logo="https://logo.m3uassets.com/setantasports2.png" group-title="⚽ Deportes",Setanta Sports 2 (UHD)
+http://iptvgo.cc/live/Will1/Will1/725280.m3u8
+#EXTINF:-1 tvg-id="sky-sports-action-uhd-uk-4k" tvg-logo="https://logo.m3uassets.com/skysportsactionhd.png" group-title="⚽ Deportes",SKY Sports ACTION UHD (UK) 4K
+http://iptvgo.cc/live/Will1/Will1/725278.m3u8
+#EXTINF:-1 tvg-id="sky-sports-mix-uk-4k" tvg-logo="https://logo.m3uassets.com/skysportsmix.png" group-title="⚽ Deportes",SKY Sports MIX (UK) 4k
+http://iptvgo.cc/live/Will1/Will1/725275.m3u8
+#EXTINF:-1 tvg-id="adrenalina-sports-network-mx-uhd" tvg-logo="https://logo.m3uassets.com/adrenalinasportsnetwork.png" group-title="⚽ Deportes",Adrenalina Sports Network MX UHD
+http://iptvgo.cc/live/Will1/Will1/716596.m3u8
+#EXTINF:-1 tvg-id="aym-sports-uhd" tvg-logo="https://logo.m3uassets.com/aymsports.png" group-title="⚽ Deportes",Aym Sports UHD
+http://iptvgo.cc/live/Will1/Will1/716841.m3u8
+#EXTINF:-1 tvg-id="aym-sports-mx-uhd" tvg-logo="https://logo.m3uassets.com/aymsports.png" group-title="⚽ Deportes",AYM Sports MX UHD
+http://iptvgo.cc/live/Will1/Will1/716592.m3u8
+#EXTINF:-1 tvg-id="tudn-mexico-uhd" tvg-logo="https://logo.m3uassets.com/tudn.png" group-title="⚽ Deportes",Tudn Mexico UHD
+http://iptvgo.cc/live/Will1/Will1/716589.m3u8
+#EXTINF:-1 tvg-id="directv-ar-uhd-1" tvg-logo="https://logo.m3uassets.com/directvsports.png" group-title="⚽ Deportes",DirecTV AR UHD #1
+http://iptvgo.cc/live/Will1/Will1/725313.m3u8
+#EXTINF:-1 tvg-id="canal-del-futbol-ec-fhd" tvg-logo="https://logo.m3uassets.com/elcanaldelfutbol.png" group-title="⚽ Deportes",Canal del Futbol (EC) FHD
+http://iptvgo.cc/live/Will1/Will1/725315.m3u8
+#EXTINF:-1 tvg-id="formula-1-fhd" tvg-logo="https://logo.m3uassets.com/formula1.png" group-title="⚽ Deportes",Formula 1 FHD
+http://iptvgo.cc/live/Will1/Will1/725295.m3u8
+#EXTINF:-1 tvg-id="sky-sports-premier-league-fhd" tvg-logo="https://logo.m3uassets.com/skysportspremierleague.png" group-title="⚽ Deportes",SKY Sports Premier League FHD
+http://iptvgo.cc/live/Will1/Will1/725274.m3u8
+#EXTINF:-1 tvg-id="super-sports-rugby-fhd" tvg-logo="https://logo.m3uassets.com/supersportrugby.png" group-title="⚽ Deportes",Super SPORTS RUGBY (FHD)
+http://iptvgo.cc/live/Will1/Will1/725266.m3u8
+#EXTINF:-1 tvg-id="espn-premium-fhd" tvg-logo="https://logo.m3uassets.com/espnpremium.png" group-title="⚽ Deportes",ESPN Premium FHD
+http://iptvgo.cc/live/Will1/Will1/671140.m3u8
+#EXTINF:-1 tvg-id="espn-2-primera-fhd" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="⚽ Deportes",ESPN 2 Primera FHD
+http://iptvgo.cc/live/Will1/Will1/687919.m3u8
+#EXTINF:-1 tvg-id="espn-4-primera-fhd" tvg-logo="https://logo.m3uassets.com/espn4.png" group-title="⚽ Deportes",ESPN 4 Primera FHD
+http://iptvgo.cc/live/Will1/Will1/687917.m3u8
+#EXTINF:-1 tvg-id="espn-primera-fhd" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="⚽ Deportes",ESPN Primera FHD
+http://iptvgo.cc/live/Will1/Will1/687920.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-premium-fhd" tvg-logo="https://logo.m3uassets.com/tntsports.png" group-title="⚽ Deportes",TNT Sports Premium FHD
+http://iptvgo.cc/live/Will1/Will1/670997.m3u8
+#EXTINF:-1 tvg-id="win-sports-opc-2-fhd" tvg-logo="https://logo.m3uassets.com/winsports.png" group-title="⚽ Deportes",WIN SPORTS Opc.2 FHD
+http://iptvgo.cc/live/Will1/Will1/687914.m3u8
+#EXTINF:-1 tvg-id="win-sports-plus-opc-2-fhd" tvg-logo="https://logo.m3uassets.com/winsportplus.png" group-title="⚽ Deportes",WIN SPORTS PLUS Opc.2 FHD
+http://iptvgo.cc/live/Will1/Will1/687913.m3u8
+#EXTINF:-1 tvg-id="win-sports-primera-fhd" tvg-logo="https://logo.m3uassets.com/winsports.png" group-title="⚽ Deportes",WIN Sports Primera FHD
+http://iptvgo.cc/live/Will1/Will1/687924.m3u8
+#EXTINF:-1 tvg-id="eurosport-2-fhd" tvg-logo="https://logo.m3uassets.com/eurosport2.png" group-title="⚽ Deportes",Eurosport 2 FHD
+http://iptvgo.cc/live/Will1/Will1/663582.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-fhd" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",Tigo Sports FHD
+http://iptvgo.cc/live/Will1/Will1/688785.m3u8
+#EXTINF:-1 tvg-id="dazn-1-fhd" tvg-logo="https://logo.m3uassets.com/dazn1.png" group-title="⚽ Deportes",Dazn 1 FHD
+http://iptvgo.cc/live/Will1/Will1/663629.m3u8
+#EXTINF:-1 tvg-id="dazn-2-fhd" tvg-logo="https://logo.m3uassets.com/dazn2.png" group-title="⚽ Deportes",Dazn 2 FHD
+http://iptvgo.cc/live/Will1/Will1/663627.m3u8
+#EXTINF:-1 tvg-id="dazn-3-fhd" tvg-logo="https://logo.m3uassets.com/dazn3.png" group-title="⚽ Deportes",Dazn 3 FHD
+http://iptvgo.cc/live/Will1/Will1/663625.m3u8
+#EXTINF:-1 tvg-id="dazn-f1-fhd" tvg-logo="https://logo.m3uassets.com/daznf1.png" group-title="⚽ Deportes",Dazn F1 FHD
+http://iptvgo.cc/live/Will1/Will1/663631.m3u8
+#EXTINF:-1 tvg-id="dazn-la-liga-2-fhd" tvg-logo="https://logo.m3uassets.com/daznlaliga2.png" group-title="⚽ Deportes",DAZN La Liga 2 FHD
+http://iptvgo.cc/live/Will1/Will1/663621.m3u8
+#EXTINF:-1 tvg-id="dazn-la-liga-fhd" tvg-logo="https://logo.m3uassets.com/daznlaliga.png" group-title="⚽ Deportes",DAZN La Liga FHD
+http://iptvgo.cc/live/Will1/Will1/663623.m3u8
+#EXTINF:-1 tvg-id="eurosport-1-fhd" tvg-logo="https://logo.m3uassets.com/eurosport1.png" group-title="⚽ Deportes",Eurosport 1 FHD
+http://iptvgo.cc/live/Will1/Will1/663584.m3u8
+#EXTINF:-1 tvg-id="eurosport-3-fhd" tvg-logo="https://logo.m3uassets.com/eurosport3.png" group-title="⚽ Deportes",Eurosport 3 FHD
+http://iptvgo.cc/live/Will1/Will1/663580.m3u8
+#EXTINF:-1 tvg-id="eurosport-4-fhd" tvg-logo="https://logo.m3uassets.com/eurosport4.png" group-title="⚽ Deportes",Eurosport 4 FHD
+http://iptvgo.cc/live/Will1/Will1/663579.m3u8
+#EXTINF:-1 tvg-id="eurosport-5-fhd" tvg-logo="https://logo.m3uassets.com/eurosport5.png" group-title="⚽ Deportes",Eurosport 5 FHD
+http://iptvgo.cc/live/Will1/Will1/663578.m3u8
+#EXTINF:-1 tvg-id="eurosport-6-fhd" tvg-logo="https://logo.m3uassets.com/eurosport6.png" group-title="⚽ Deportes",Eurosport 6 FHD
+http://iptvgo.cc/live/Will1/Will1/663577.m3u8
+#EXTINF:-1 tvg-id="eurosport-7-fhd" tvg-logo="https://logo.m3uassets.com/eurosport7.png" group-title="⚽ Deportes",Eurosport 7 FHD
+http://iptvgo.cc/live/Will1/Will1/663576.m3u8
+#EXTINF:-1 tvg-id="eurosport-8-fhd" tvg-logo="https://logo.m3uassets.com/eurosport8.png" group-title="⚽ Deportes",Eurosport 8 FHD
+http://iptvgo.cc/live/Will1/Will1/663575.m3u8
+#EXTINF:-1 tvg-id="eurosport-9-fhd" tvg-logo="https://logo.m3uassets.com/eurosport9.png" group-title="⚽ Deportes",Eurosport 9 FHD
+http://iptvgo.cc/live/Will1/Will1/663574.m3u8
+#EXTINF:-1 tvg-id="gol-peru-fhd-liga" tvg-logo="https://logo.m3uassets.com/gol.png" group-title="⚽ Deportes",Gol Peru FHD Liga
+http://iptvgo.cc/live/Will1/Will1/688437.m3u8
+#EXTINF:-1 tvg-id="fox-deportes-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="⚽ Deportes",Fox Deportes HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1114.m3u8
+#EXTINF:-1 tvg-id="espn-4-hd-latam" tvg-logo="https://logo.m3uassets.com/espn4.png" group-title="⚽ Deportes",ESPN 4 HD (LATAM)
+http://iptvgo.cc/live/Will1/Will1/725307.m3u8
+#EXTINF:-1 tvg-id="directv-sports-hd-col" tvg-logo="https://logo.m3uassets.com/directvsports.png" group-title="⚽ Deportes",DirecTV Sports HD (COL)
+http://iptvgo.cc/live/Will1/Will1/725310.m3u8
+#EXTINF:-1 tvg-id="espn-2-hd-colombia" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="⚽ Deportes",ESPN 2 HD Colombia
+http://iptvgo.cc/live/Will1/Will1/725309.m3u8
+#EXTINF:-1 tvg-id="espn-hd-chile" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="⚽ Deportes",ESPN HD Chile
+http://iptvgo.cc/live/Will1/Will1/725301.m3u8
+#EXTINF:-1 tvg-id="espn-hd-colombia" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="⚽ Deportes",ESPN HD Colombia
+http://iptvgo.cc/live/Will1/Will1/725300.m3u8
+#EXTINF:-1 tvg-id="deportv-hd" tvg-logo="https://logo.m3uassets.com/deportv.png" group-title="⚽ Deportes",Deportv HD
+http://iptvgo.cc/live/Will1/Will1/725314.m3u8
+#EXTINF:-1 tvg-id="fox-sports-1-hd-arg" tvg-logo="https://logo.m3uassets.com/foxsport1.png" group-title="⚽ Deportes",FOX Sports 1 HD ARG
+http://iptvgo.cc/live/Will1/Will1/670968.m3u8
+#EXTINF:-1 tvg-id="fox-sports-2-hd-arg" tvg-logo="https://logo.m3uassets.com/foxsports2arg.png" group-title="⚽ Deportes",FOX Sports 2 HD ARG
+http://iptvgo.cc/live/Will1/Will1/670970.m3u8
+#EXTINF:-1 tvg-id="fox-sports-3-hd-arg" tvg-logo="https://logo.m3uassets.com/foxsports3arg.png" group-title="⚽ Deportes",FOX Sports 3 HD ARG
+http://iptvgo.cc/live/Will1/Will1/670969.m3u8
+#EXTINF:-1 tvg-id="tyc-sports-hd" tvg-logo="https://logo.m3uassets.com/tycsports.png" group-title="⚽ Deportes",TYC Sports HD
+http://iptvgo.cc/live/Will1/Will1/725252.m3u8
+#EXTINF:-1 tvg-id="golf-channel-hd" tvg-logo="https://logo.m3uassets.com/sgolfchannel.png" group-title="⚽ Deportes",Golf Channel HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/504.m3u8
+#EXTINF:-1 tvg-id="directv-sports-2-hd" tvg-logo="https://logo.m3uassets.com/directvsports2.png" group-title="⚽ Deportes",DirecTV Sports 2 HD
+http://iptvgo.cc/live/Will1/Will1/725311.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-honduras-hd" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",Tigo Sports Honduras HD
+http://iptvgo.cc/live/Will1/Will1/725262.m3u8
+#EXTINF:-1 tvg-id="box-epic-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c8/BoxNation2014Logo.png" group-title="⚽ Deportes",BOX Epic HD
+http://iptvgo.cc/live/Will1/Will1/725316.m3u8
+#EXTINF:-1 tvg-id="directv-sports-hd" tvg-logo="https://logo.m3uassets.com/directtvsports+.png" group-title="⚽ Deportes",DirecTV Sports + HD
+http://iptvgo.cc/live/Will1/Will1/725312.m3u8
+#EXTINF:-1 tvg-id="dsports-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="⚽ Deportes",DSports HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/324.m3u8
+#EXTINF:-1 tvg-id="dsports-2-hd" tvg-logo="" group-title="⚽ Deportes",DSports 2 HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/317.m3u8
+#EXTINF:-1 tvg-id="espn-5-hd" tvg-logo="https://logo.m3uassets.com/espn5.png" group-title="⚽ Deportes",ESPN 5 HD
+http://iptvgo.cc/live/Will1/Will1/725306.m3u8
+#EXTINF:-1 tvg-id="espn-6-hd" tvg-logo="https://logo.m3uassets.com/espn6.png" group-title="⚽ Deportes",ESPN 6 HD
+http://iptvgo.cc/live/Will1/Will1/725305.m3u8
+#EXTINF:-1 tvg-id="espn-7-hd" tvg-logo="https://logo.m3uassets.com/espn7.png" group-title="⚽ Deportes",ESPN 7 HD
+http://iptvgo.cc/live/Will1/Will1/725304.m3u8
+#EXTINF:-1 tvg-id="espn-co-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="⚽ Deportes",ESPN CO HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1167.m3u8
+#EXTINF:-1 tvg-id="espn-plus-hd" tvg-logo="https://logo.m3uassets.com/espnplus.png" group-title="⚽ Deportes",ESPN Plus HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/405.m3u8
+#EXTINF:-1 tvg-id="fox-sports-hd" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="⚽ Deportes",FOX Sports HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/454.m3u8
+#EXTINF:-1 tvg-id="fox-sports-premium-hd" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="⚽ Deportes",FOX Sports Premium HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/463.m3u8
+#EXTINF:-1 tvg-id="gol-peru-hd" tvg-logo="https://logo.m3uassets.com/gol.png" group-title="⚽ Deportes",Gol Peru HD
+http://iptvgo.cc/live/Will1/Will1/725290.m3u8
+#EXTINF:-1 tvg-id="gol-tv-hd" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="⚽ Deportes",Gol TV HD
+http://iptvgo.cc/live/Will1/Will1/725289.m3u8
+#EXTINF:-1 tvg-id="gol-tvhd" tvg-logo="" group-title="⚽ Deportes",Gol TVHD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/492.m3u8
+#EXTINF:-1 tvg-id="goltv-ecuador-hd" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="⚽ Deportes",GolTV Ecuador HD
+http://iptvgo.cc/live/Will1/Will1/725288.m3u8
+#EXTINF:-1 tvg-id="goltv-usa-hd" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="⚽ Deportes",GolTV USA HD
+http://iptvgo.cc/live/Will1/Will1/725287.m3u8
+#EXTINF:-1 tvg-id="sky-sports-la-liga-hd" tvg-logo="https://logodownload.org/wp-content/uploads/2020/06/sky-sports-logo-5.png" group-title="⚽ Deportes",SKY Sports la Liga HD
+http://iptvgo.cc/live/Will1/Will1/725277.m3u8
+#EXTINF:-1 tvg-id="ufc-network-hd" tvg-logo="https://logo.m3uassets.com/ufcnetwork.png" group-title="⚽ Deportes",UFC Network HD
+http://iptvgo.cc/live/Will1/Will1/725249.m3u8
+#EXTINF:-1 tvg-id="ufc-tv-hd" tvg-logo="https://logo.m3uassets.com/ufc.png" group-title="⚽ Deportes",UFC TV HD
+http://iptvgo.cc/live/Will1/Will1/725248.m3u8
+#EXTINF:-1 tvg-id="canal-deportes-13d-chile-hd" tvg-logo="https://logo.m3uassets.com/canal+deportes.png" group-title="⚽ Deportes",Canal Deportes 13D Chile (HD)
+http://iptvgo.cc/live/Will1/Will1/688032.m3u8
+#EXTINF:-1 tvg-id="esports-max-hd" tvg-logo="https://logo.m3uassets.com/sportsmax.png" group-title="⚽ Deportes",Esports MAX HD
+http://iptvgo.cc/live/Will1/Will1/688215.m3u8
+#EXTINF:-1 tvg-id="espn-6-fox-3-hd" tvg-logo="https://barrettmedia.com/wp-content/uploads/2022/10/BIG-12-ESPN-FOX-SPORTS.jpg" group-title="⚽ Deportes",Espn 6 Fox 3 HD
+http://iptvgo.cc/live/Will1/Will1/688064.m3u8
+#EXTINF:-1 tvg-id="estadio-tnt-sports-hd" tvg-logo="https://theme.zdassets.com/theme_assets/240700/dae0ef52ea2086955d824cade19804fb83f9efe2.png" group-title="⚽ Deportes",Estadio TNT Sports HD
+http://iptvgo.cc/live/Will1/Will1/688069.m3u8
+#EXTINF:-1 tvg-id="directv-sports-primera-hd" tvg-logo="https://logo.m3uassets.com/directvsports.png" group-title="⚽ Deportes",DirecTV Sports Primera HD
+http://iptvgo.cc/live/Will1/Will1/687921.m3u8
+#EXTINF:-1 tvg-id="espn-3-primera-hd" tvg-logo="https://logo.m3uassets.com/espn3.png" group-title="⚽ Deportes",ESPN 3 Primera HD
+http://iptvgo.cc/live/Will1/Will1/687918.m3u8
+#EXTINF:-1 tvg-id="fox-sports-2-primera-hd" tvg-logo="https://logo.m3uassets.com/foxsports2.png" group-title="⚽ Deportes",FOX Sports 2 Primera HD
+http://iptvgo.cc/live/Will1/Will1/687916.m3u8
+#EXTINF:-1 tvg-id="fox-sports-3-primera-hd" tvg-logo="https://logo.m3uassets.com/foxsports3.png" group-title="⚽ Deportes",FOX Sports 3 Primera HD
+http://iptvgo.cc/live/Will1/Will1/687915.m3u8
+#EXTINF:-1 tvg-id="el-canal-del-futbol-liga-ecuador-hd" tvg-logo="https://logo.m3uassets.com/elcanaldelfutbol.png" group-title="⚽ Deportes",EL CANAL DEL FUTBOL Liga Ecuador HD
+http://iptvgo.cc/live/Will1/Will1/683416.m3u8
+#EXTINF:-1 tvg-id="best-cable-sports-peru-hd" tvg-logo="https://logo.m3uassets.com/bestcablesportsperu.png" group-title="⚽ Deportes",Best Cable Sports Perú HD
+http://iptvgo.cc/live/Will1/Will1/688371.m3u8
+#EXTINF:-1 tvg-id="cpremium-hd" tvg-logo="https://logo.m3uassets.com/espnpremium.png" group-title="⚽ Deportes",cPREMIUM HD
+http://iptvgo.cc/live/Will1/Will1/725299.m3u8
+#EXTINF:-1 tvg-id="deportes-tigo-liga-bolivia-hd" tvg-logo="https://logo.m3uassets.com/mdeportes.png" group-title="⚽ Deportes",Deportes TIGO Liga Bolivia HD
+http://iptvgo.cc/live/Will1/Will1/688208.m3u8
+#EXTINF:-1 tvg-id="deportes-tv-hd" tvg-logo="https://comteco.com.bo/img/upload/canales/boliviatv-2.png" group-title="⚽ Deportes",Deportes TV HD
+http://iptvgo.cc/live/Will1/Will1/688188.m3u8
+#EXTINF:-1 tvg-id="dtv-play-deporte-total-hd" tvg-logo="https://deportetotal.com.bo/wp-content/uploads/2018/09/dt-horizontal-logo.png" group-title="⚽ Deportes",DTV Play Deporte Total HD
+http://iptvgo.cc/live/Will1/Will1/688217.m3u8
+#EXTINF:-1 tvg-id="px-sports-hd" tvg-logo="https://logo.m3uassets.com/pxsports.png" group-title="⚽ Deportes",PX Sports HD
+http://iptvgo.cc/live/Will1/Will1/671134.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-2-hd" tvg-logo="https://logo.m3uassets.com/tntsports2.png" group-title="⚽ Deportes",TNT Sports 2 HD
+http://iptvgo.cc/live/Will1/Will1/688071.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-3-hd" tvg-logo="https://logo.m3uassets.com/tntsports3.png" group-title="⚽ Deportes",TNT Sports 3 HD
+http://iptvgo.cc/live/Will1/Will1/688070.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-hd-3" tvg-logo="https://logo.m3uassets.com/tntsports3.png" group-title="⚽ Deportes",TNT Sports HD #3
+http://iptvgo.cc/live/Will1/Will1/688073.m3u8
+#EXTINF:-1 tvg-id="win-sports-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Win_Sports_logo.svg/960px-Win_Sports_logo.svg.png" group-title="⚽ Deportes",Win Sports HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1044.m3u8
+#EXTINF:-1 tvg-id="win-sports-plus-hd" tvg-logo="" group-title="⚽ Deportes",Win Sports Plus HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1040.m3u8
+#EXTINF:-1 tvg-id="goltv-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/GOLTV.png" group-title="⚽ Deportes",GolTV HD
+http://iptvgo.cc/live/Will1/Will1/683447.m3u8
+#EXTINF:-1 tvg-id="goltv-hd-2" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="⚽ Deportes",GolTV HD #2
+http://iptvgo.cc/live/Will1/Will1/683435.m3u8
+#EXTINF:-1 tvg-id="goltv-liga-ecuador-hd" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="⚽ Deportes",GolTV Liga Ecuador HD
+http://iptvgo.cc/live/Will1/Will1/683419.m3u8
+#EXTINF:-1 tvg-id="goltv-liga-ecuador-hd-2" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="⚽ Deportes",GolTV Liga Ecuador HD #2
+http://iptvgo.cc/live/Will1/Will1/683418.m3u8
+#EXTINF:-1 tvg-id="dazn-4-hd" tvg-logo="https://logo.m3uassets.com/dazn4.png" group-title="⚽ Deportes",Dazn 4 HD
+http://iptvgo.cc/live/Will1/Will1/663624.m3u8
+#EXTINF:-1 tvg-id="goltv-hd-primera" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="⚽ Deportes",GolTV HD Primera
+http://iptvgo.cc/live/Will1/Will1/688105.m3u8
+#EXTINF:-1 tvg-id="fox-sports-deportes" tvg-logo="https://logo.m3uassets.com/foxsportsdeportes.png" group-title="⚽ Deportes",FOX Sports Deportes
+http://iptvgo.cc/live/Will1/Will1/725293.m3u8
+#EXTINF:-1 tvg-id="bein-sports-xtra-en-espanol" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="⚽ Deportes",beIN Sports XTRA en Español
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-id="espn-1-sur" tvg-logo="" group-title="⚽ Deportes",ESPN 1 (Sur)
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/368.m3u8
+#EXTINF:-1 tvg-id="espn-extra-sur" tvg-logo="https://logo.m3uassets.com/espnextra.png" group-title="⚽ Deportes",ESPN Extra SUR
+http://iptvgo.cc/live/Will1/Will1/671141.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-chile" tvg-logo="https://logo.m3uassets.com/tntsports.png" group-title="⚽ Deportes",TNT Sports Chile
+http://iptvgo.cc/live/Will1/Will1/725261.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-chile-3" tvg-logo="https://logo.m3uassets.com/tntsports3.png" group-title="⚽ Deportes",TNT Sports Chile #3
+http://iptvgo.cc/live/Will1/Will1/725260.m3u8
+#EXTINF:-1 tvg-id="tyc-sports-internacional" tvg-logo="https://logo.m3uassets.com/tycsports.png" group-title="⚽ Deportes",TYC Sports Internacional
+http://iptvgo.cc/live/Will1/Will1/725251.m3u8
+#EXTINF:-1 tvg-id="eurosport" tvg-logo="https://logo.m3uassets.com/eurosport.png" group-title="⚽ Deportes",Eurosport
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/414.m3u8
+#EXTINF:-1 tvg-id="tennis-channel" tvg-logo="https://logo.m3uassets.com/stennischannel.png" group-title="⚽ Deportes",Tennis Channel
+http://iptvgo.cc/live/Will1/Will1/725263.m3u8
+#EXTINF:-1 tvg-id="bein-sports" tvg-logo="https://logo.m3uassets.com/beinsports.png" group-title="⚽ Deportes",beIN Sports
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/88.m3u8
+#EXTINF:-1 tvg-id="bein-sports-xtra-n" tvg-logo="https://logo.m3uassets.com/beinsportsxtra.png" group-title="⚽ Deportes",Bein Sports Xtra Ñ
+http://iptvgo.cc/live/Will1/Will1/725318.m3u8
+#EXTINF:-1 tvg-id="claro-sports" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="⚽ Deportes",Claro Sports
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/201.m3u8
+#EXTINF:-1 tvg-id="directv-sports-1" tvg-logo="https://logo.m3uassets.com/directvsports.png" group-title="⚽ Deportes",DirecTV Sports 1
+http://iptvgo.cc/live/Will1/Will1/725338.m3u8
+#EXTINF:-1 tvg-id="espnmx" tvg-logo="" group-title="⚽ Deportes",Espnmx
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1112.m3u8
+#EXTINF:-1 tvg-id="f1-tv" tvg-logo="" group-title="⚽ Deportes",F1 TV
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/426.m3u8
+#EXTINF:-1 tvg-id="gol-tvec" tvg-logo="" group-title="⚽ Deportes",Gol TVEC
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1060.m3u8
+#EXTINF:-1 tvg-id="red-bull-tv" tvg-logo="https://logo.m3uassets.com/sredbulltv.png" group-title="⚽ Deportes",RED Bull TV
+http://iptvgo.cc/live/Will1/Will1/725282.m3u8
+#EXTINF:-1 tvg-id="sky-sports" tvg-logo="https://logo.m3uassets.com/skysport.png" group-title="⚽ Deportes",SKY Sports
+http://iptvgo.cc/live/Will1/Will1/725279.m3u8
+#EXTINF:-1 tvg-id="sky-sports-main-event-uk" tvg-logo="https://logo.m3uassets.com/skysportsmainevents.png" group-title="⚽ Deportes",SKY Sports Main Event (UK)
+http://iptvgo.cc/live/Will1/Will1/725276.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-bo" tvg-logo="" group-title="⚽ Deportes",Tigo Sports BO
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/905.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-gt" tvg-logo="" group-title="⚽ Deportes",Tigo Sports GT
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/904.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-pa" tvg-logo="" group-title="⚽ Deportes",Tigo Sports PA
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/906.m3u8
+#EXTINF:-1 tvg-id="tudn-xtra-1" tvg-logo="https://logo.m3uassets.com/tudnxtra1.png" group-title="⚽ Deportes",Tudn Xtra #1
+http://iptvgo.cc/live/Will1/Will1/725258.m3u8
+#EXTINF:-1 tvg-id="tudn-xtra-2" tvg-logo="https://logo.m3uassets.com/tudnxtra2.png" group-title="⚽ Deportes",Tudn Xtra #2
+http://iptvgo.cc/live/Will1/Will1/725257.m3u8
+#EXTINF:-1 tvg-id="tudn-xtra-3" tvg-logo="https://logo.m3uassets.com/tudnxtra3.png" group-title="⚽ Deportes",Tudn Xtra #3
+http://iptvgo.cc/live/Will1/Will1/725256.m3u8
+#EXTINF:-1 tvg-id="tudn-xtra-4" tvg-logo="https://logo.m3uassets.com/tudnxtra4.png" group-title="⚽ Deportes",Tudn Xtra #4
+http://iptvgo.cc/live/Will1/Will1/725255.m3u8
+#EXTINF:-1 tvg-id="wwe-network" tvg-logo="https://logo.m3uassets.com/swwenetwork.png" group-title="⚽ Deportes",WWE Network
+http://iptvgo.cc/live/Will1/Will1/725242.m3u8
+#EXTINF:-1 tvg-id="espn-2-caribbean" tvg-logo="https://logo.m3uassets.com/espn2caribbean.png" group-title="⚽ Deportes",ESPN 2 Caribbean
+http://iptvgo.cc/live/Will1/Will1/280198.m3u8
+#EXTINF:-1 tvg-id="espn-2c" tvg-logo="https://logo.m3uassets.com/espn2co.png" group-title="⚽ Deportes",ESPN 2C
+http://iptvgo.cc/live/Will1/Will1/304052.m3u8
+#EXTINF:-1 tvg-id="espn-c" tvg-logo="https://logo.m3uassets.com/espnco.png" group-title="⚽ Deportes",ESPN C
+http://iptvgo.cc/live/Will1/Will1/304053.m3u8
+#EXTINF:-1 tvg-id="espn-caribbean" tvg-logo="https://logo.m3uassets.com/espncaribbean.png" group-title="⚽ Deportes",ESPN Caribbean
+http://iptvgo.cc/live/Will1/Will1/280197.m3u8
+#EXTINF:-1 tvg-id="espn-dos" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="⚽ Deportes",ESPN DOS
+http://iptvgo.cc/live/Will1/Will1/303635.m3u8
+#EXTINF:-1 tvg-id="espn1" tvg-logo="https://logo.m3uassets.com/espn1.png" group-title="⚽ Deportes",ESPN1
+http://iptvgo.cc/live/Will1/Will1/304097.m3u8
+#EXTINF:-1 tvg-id="espn2" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="⚽ Deportes",ESPN2
+http://iptvgo.cc/live/Will1/Will1/304096.m3u8
+#EXTINF:-1 tvg-id="espnu" tvg-logo="https://logo.m3uassets.com/espnu.png" group-title="⚽ Deportes",Espnu
+http://iptvgo.cc/live/Will1/Will1/303971.m3u8
+#EXTINF:-1 tvg-id="fight-sports" tvg-logo="https://logo.m3uassets.com/fightsports.png" group-title="⚽ Deportes",Fight Sports
+http://iptvgo.cc/live/Will1/Will1/303721.m3u8
+#EXTINF:-1 tvg-id="flow-sports" tvg-logo="https://logo.m3uassets.com/flowsportscar.png" group-title="⚽ Deportes",Flow Sports
+http://iptvgo.cc/live/Will1/Will1/304095.m3u8
+#EXTINF:-1 tvg-id="flow-sports-1" tvg-logo="https://logo.m3uassets.com/flowsports.pngv" group-title="⚽ Deportes",Flow Sports 1
+http://iptvgo.cc/live/Will1/Will1/280196.m3u8
+#EXTINF:-1 tvg-id="flow-sports-2" tvg-logo="https://logo.m3uassets.com/flowsportscar.png" group-title="⚽ Deportes",Flow Sports 2
+http://iptvgo.cc/live/Will1/Will1/303868.m3u8
+#EXTINF:-1 tvg-id="fox-soccer-plus" tvg-logo="https://logo.m3uassets.com/foxsoccerplus.png" group-title="⚽ Deportes",FOX Soccer Plus
+http://iptvgo.cc/live/Will1/Will1/303863.m3u8
+#EXTINF:-1 tvg-id="adrenalina-sports-network" tvg-logo="https://logo.m3uassets.com/adrenalinasportsnetwork.png" group-title="⚽ Deportes",Adrenalina Sports Network
+http://iptvgo.cc/live/Will1/Will1/7902.m3u8
+#EXTINF:-1 tvg-id="bein-sports-xtra-n-mx" tvg-logo="https://logo.m3uassets.com/beinsportsxtra.png" group-title="⚽ Deportes",Bein Sports Xtra Ñ MX
+http://iptvgo.cc/live/Will1/Will1/716600.m3u8
+#EXTINF:-1 tvg-id="claro-sports-la-liga-mx" tvg-logo="https://logo.m3uassets.com/clarosports.png" group-title="⚽ Deportes",Claro SPORTS (La Liga) MX
+http://iptvgo.cc/live/Will1/Will1/716591.m3u8
+#EXTINF:-1 tvg-id="cable-onda-sports" tvg-logo="https://logo.m3uassets.com/cableondasports.png" group-title="⚽ Deportes",Cable Onda Sports
+http://iptvgo.cc/live/Will1/Will1/688500.m3u8
+#EXTINF:-1 tvg-id="cable-onda-sports-fc" tvg-logo="https://logo.m3uassets.com/cableondasportsfc.png" group-title="⚽ Deportes",Cable Onda Sports FC
+http://iptvgo.cc/live/Will1/Will1/688501.m3u8
+#EXTINF:-1 tvg-id="directv-sports-peru-liga" tvg-logo="https://logo.m3uassets.com/directvsports.png" group-title="⚽ Deportes",DirecTV Sports (PERU) Liga
+http://iptvgo.cc/live/Will1/Will1/688442.m3u8
+#EXTINF:-1 tvg-id="fox-sports-venezuela" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="⚽ Deportes",FOX Sports Venezuela
+http://iptvgo.cc/live/Will1/Will1/688484.m3u8
+#EXTINF:-1 tvg-id="dazn-combat" tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" group-title="⚽ Deportes",DAZN Combat
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+#EXTINF:-1 tvg-id="dsports-2-dgo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="⚽ Deportes",DSports 2 (DGO)
+http://45.134.141.161/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="espn-8" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/deportes/CHespn8.png" group-title="⚽ Deportes",ESPN 8
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-id="fifa-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/deportes/CHfifatv.png" group-title="⚽ Deportes",Fifa TV
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="garage-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/deportes/CHgaragetv.png" group-title="⚽ Deportes",Garage TV
+https://stream1.sersat.com/hls/garagetv.m3u8
+#EXTINF:-1 tvg-id="movil-tv-turf" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/deportes/CHmoviltvturf.png" group-title="⚽ Deportes",Movil TV Turf
+https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
+#EXTINF:-1 tvg-id="pluto-tv-deportes" tvg-logo="https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png" group-title="⚽ Deportes",Pluto TV Deportes
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:-1 tvg-id="teleformula" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/noticias-internacionales/CHteleformula.png" group-title="⚽ Deportes",TeleFormula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+#EXTINF:-1 tvg-id="xtrema-tv-cna-deportes-2" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/deportes/CHxtremadeportes.png" group-title="⚽ Deportes",Xtrema TV Cna Deportes 2
+https://stmv6.voxtvhd.com.br/cnardeportes/cnardeportes/playlist.m3u8
+#EXTINF:-1 tvg-id="awapa-sports-television" tvg-logo="https://w7.pngwing.com/pngs/627/787/png-transparent-flag-of-el-salvador-nicaragua-flag-miscellaneous-flag-logo-thumbnail.png" group-title="⚽ Deportes",AWAPA SPORTS Televisión
+http://iptvgo.cc/live/Will1/Will1/688771.m3u8
+#EXTINF:-1 tvg-id="c-sport" tvg-logo="https://logo.m3uassets.com/sport.png" group-title="⚽ Deportes",C Sport
+http://iptvgo.cc/live/Will1/Will1/304067.m3u8
+#EXTINF:-1 tvg-id="c-sport-2" tvg-logo="" group-title="⚽ Deportes",C Sport 2
+http://iptvgo.cc/live/Will1/Will1/304066.m3u8
+#EXTINF:-1 tvg-id="car-sports-max-1" tvg-logo="https://logo.m3uassets.com/sportsmax.png" group-title="⚽ Deportes",Car Sports Max 1
+http://iptvgo.cc/live/Will1/Will1/304093.m3u8
+#EXTINF:-1 tvg-id="cdn-2-sports-deportes" tvg-logo="https://cdndeportes.com.do/wp-content/uploads/2020/01/cdndeportes-logo.png" group-title="⚽ Deportes",CDN 2 Sports (Deportes)
+http://iptvgo.cc/live/Will1/Will1/688593.m3u8
+#EXTINF:-1 tvg-id="cdn-deportes-do" tvg-logo="https://tvonline.com.do/wp-content/uploads/2021/07/cdn-deportes-online-cdn-sportmax-en-vivo.jpg" group-title="⚽ Deportes",CDN Deportes (DO)
+http://iptvgo.cc/live/Will1/Will1/688662.m3u8
+#EXTINF:-1 tvg-id="contacto-deportivo-futbol-moyobamba" tvg-logo="https://logo.m3uassets.com/contactodeportivo.png" group-title="⚽ Deportes",Contacto Deportivo Fútbol (Moyobamba)
+http://iptvgo.cc/live/Will1/Will1/688425.m3u8
+#EXTINF:-1 tvg-id="d-sports" tvg-logo="https://match-images.icdb.tv/2e8bb4c6-ce36-458e-8397-5e5182cc0474.jpg" group-title="⚽ Deportes",D Sports
+http://iptvgo.cc/live/Will1/Will1/671133.m3u8
+#EXTINF:-1 tvg-id="d-sports-2" tvg-logo="https://match-images.icdb.tv/2e8bb4c6-ce36-458e-8397-5e5182cc0474.jpg" group-title="⚽ Deportes",D Sports 2
+http://iptvgo.cc/live/Will1/Will1/671132.m3u8
+#EXTINF:-1 tvg-id="flowsports" tvg-logo="https://logo.m3uassets.com/flowsports.png" group-title="⚽ Deportes",Flowsports
+http://iptvgo.cc/live/Will1/Will1/304070.m3u8
+#EXTINF:-1 tvg-id="fox-business-network" tvg-logo="https://logo.m3uassets.com/foxbusinessnetwork.png" group-title="⚽ Deportes",Fox Business Network
+http://iptvgo.cc/live/Will1/Will1/303989.m3u8
+#EXTINF:-1 tvg-id="radio-boom-champions-94-1-fm-tg" tvg-logo="" group-title="⚽ Deportes",Radio Boom Champions (94.1 FM) (TG)
+http://iptvgo.cc/live/Will1/Will1/303939.m3u8
+#EXTINF:-1 tvg-id="tyc-sports-2" tvg-logo="https://logo.m3uassets.com/tycsports2.png" group-title="⚽ Deportes",TYC Sports 2
+http://iptvgo.cc/live/Will1/Will1/841846.m3u8
+#EXTINF:-1 tvg-id="nfl-network" tvg-logo="https://logo.m3uassets.com/nflnetwork.png" group-title="⚽ Deportes",NFL Network
+http://iptvgo.cc/live/Will1/Will1/303556.m3u8
+#EXTINF:-1 tvg-id="sportsmax-cricket" tvg-logo="https://logo.m3uassets.com/sportsmaxcricket.png" group-title="⚽ Deportes",SportsMax Cricket
+http://iptvgo.cc/live/Will1/Will1/303714.m3u8
+#EXTINF:-1 tvg-id="sportsmax-cricket-s2" tvg-logo="https://logo.m3uassets.com/sportsmaxcricket.png" group-title="⚽ Deportes",SportsMax Cricket (S2)
+http://iptvgo.cc/live/Will1/Will1/303717.m3u8
+#EXTINF:-1 tvg-id="hi-sports" tvg-logo="https://logo.m3uassets.com/sports.png" group-title="⚽ Deportes",Hi Sports
+http://iptvgo.cc/live/Will1/Will1/837277.m3u8
+#EXTINF:-1 tvg-id="sky-sports-1" tvg-logo="https://logo.m3uassets.com/skysport1.png" group-title="⚽ Deportes",Sky Sports 1
+http://iptvgo.cc/live/Will1/Will1/716597.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-2-bolivia-primera" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",TIGO SPORTS 2 BOLIVIA Primera
+http://iptvgo.cc/live/Will1/Will1/688220.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-3-bolivia-primera" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",TIGO SPORTS 3 BOLIVIA Primera
+http://iptvgo.cc/live/Will1/Will1/688219.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-bolivia-primera" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",TIGO SPORTS BOLIVIA Primera
+http://iptvgo.cc/live/Will1/Will1/688221.m3u8
+#EXTINF:-1 tvg-id="ec-canal-del-futbol" tvg-logo="" group-title="⚽ Deportes",EC Canal Del Futbol
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/342.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-el-salvador" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",Tigo Sports el Salvador
+http://iptvgo.cc/live/Will1/Will1/688784.m3u8
+#EXTINF:-1 tvg-id="dazn-femenino-1" tvg-logo="https://logo.m3uassets.com/3dazn.png" group-title="⚽ Deportes",DAZN Femenino 1
+http://iptvgo.cc/live/Will1/Will1/663475.m3u8
+#EXTINF:-1 tvg-id="dazn-femenino-2" tvg-logo="https://logo.m3uassets.com/3dazn.png" group-title="⚽ Deportes",DAZN Femenino 2
+http://iptvgo.cc/live/Will1/Will1/663474.m3u8
+#EXTINF:-1 tvg-id="dazn-femenino-3" tvg-logo="https://logo.m3uassets.com/3dazn.png" group-title="⚽ Deportes",DAZN Femenino 3
+http://iptvgo.cc/live/Will1/Will1/663473.m3u8
+#EXTINF:-1 tvg-id="dazn-femenino-4" tvg-logo="https://logo.m3uassets.com/3dazn.png" group-title="⚽ Deportes",DAZN Femenino 4
+http://iptvgo.cc/live/Will1/Will1/663472.m3u8
+#EXTINF:-1 tvg-id="dazn-femenino-5" tvg-logo="https://logo.m3uassets.com/3dazn.png" group-title="⚽ Deportes",DAZN Femenino 5
+http://iptvgo.cc/live/Will1/Will1/663471.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-1" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 1
+http://iptvgo.cc/live/Will1/Will1/663610.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-10" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 10
+http://iptvgo.cc/live/Will1/Will1/663601.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-11" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 11
+http://iptvgo.cc/live/Will1/Will1/663600.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-12" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 12
+http://iptvgo.cc/live/Will1/Will1/663599.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-13" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 13
+http://iptvgo.cc/live/Will1/Will1/663598.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-14" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 14
+http://iptvgo.cc/live/Will1/Will1/663597.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-15" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 15
+http://iptvgo.cc/live/Will1/Will1/663596.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-2" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 2
+http://iptvgo.cc/live/Will1/Will1/663609.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-4" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 4
+http://iptvgo.cc/live/Will1/Will1/663607.m3u8
+#EXTINF:-1 tvg-id="dazn-nfl-7" tvg-logo="https://logo.m3uassets.com/dazn.png" group-title="⚽ Deportes",Dazn NFL 7
+http://iptvgo.cc/live/Will1/Will1/663604.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-1" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 1
+http://iptvgo.cc/live/Will1/Will1/663595.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-10" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 10
+http://iptvgo.cc/live/Will1/Will1/663586.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-2" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 2
+http://iptvgo.cc/live/Will1/Will1/663594.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-3" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 3
+http://iptvgo.cc/live/Will1/Will1/663593.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-4" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 4
+http://iptvgo.cc/live/Will1/Will1/663592.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-5" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 5
+http://iptvgo.cc/live/Will1/Will1/663591.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-6" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 6
+http://iptvgo.cc/live/Will1/Will1/663590.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-7" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 7
+http://iptvgo.cc/live/Will1/Will1/663589.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-8" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 8
+http://iptvgo.cc/live/Will1/Will1/663588.m3u8
+#EXTINF:-1 tvg-id="dazn-serie-a-9" tvg-logo="https://logo.m3uassets.com/daznseriea1.png" group-title="⚽ Deportes",DAZN Serie A 9
+http://iptvgo.cc/live/Will1/Will1/663587.m3u8
+#EXTINF:-1 tvg-id="nba-tv-1" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 1
+http://iptvgo.cc/live/Will1/Will1/663500.m3u8
+#EXTINF:-1 tvg-id="nba-tv-10" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 10
+http://iptvgo.cc/live/Will1/Will1/663491.m3u8
+#EXTINF:-1 tvg-id="nba-tv-2" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 2
+http://iptvgo.cc/live/Will1/Will1/663499.m3u8
+#EXTINF:-1 tvg-id="nba-tv-3" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 3
+http://iptvgo.cc/live/Will1/Will1/663498.m3u8
+#EXTINF:-1 tvg-id="nba-tv-4" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 4
+http://iptvgo.cc/live/Will1/Will1/663497.m3u8
+#EXTINF:-1 tvg-id="nba-tv-5" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 5
+http://iptvgo.cc/live/Will1/Will1/663496.m3u8
+#EXTINF:-1 tvg-id="nba-tv-6" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 6
+http://iptvgo.cc/live/Will1/Will1/663495.m3u8
+#EXTINF:-1 tvg-id="nba-tv-7" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 7
+http://iptvgo.cc/live/Will1/Will1/663494.m3u8
+#EXTINF:-1 tvg-id="nba-tv-8" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 8
+http://iptvgo.cc/live/Will1/Will1/663493.m3u8
+#EXTINF:-1 tvg-id="nba-tv-9" tvg-logo="https://logo.m3uassets.com/nbatv.png" group-title="⚽ Deportes",NBA TV 9
+http://iptvgo.cc/live/Will1/Will1/663492.m3u8
+#EXTINF:-1 tvg-id="tigo-sports-guatemala" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",Tigo Sports (GUATEMALA)
+http://iptvgo.cc/live/Will1/Will1/688689.m3u8
+#EXTINF:-1 tvg-id="ligue-centro-tigo-sports-panama" tvg-logo="https://logo.m3uassets.com/tigosports.png" group-title="⚽ Deportes",LIGUE Centro · Tigo Sports (PANAMA)
+http://iptvgo.cc/live/Will1/Will1/688493.m3u8
+#EXTINF:-1 tvg-id="bein-sports-xtra" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA8000043F_20260421T140211SQUARE.png" group-title="⚽ Deportes",beIN SPORTS XTRA
+http://iptvgo.cc/live/Will1/Will1/829388.m3u8
+#EXTINF:-1 tvg-id="the-nba-channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA36000019W_20260414T005106SQUARE.png" group-title="⚽ Deportes",The NBA Channel
+http://iptvgo.cc/live/Will1/Will1/829398.m3u8
+#EXTINF:-1 tvg-id="willow-sports" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA20000016D_20260112T181659SQUARE.png" group-title="⚽ Deportes",Willow Sports
+http://iptvgo.cc/live/Will1/Will1/829387.m3u8
+#EXTINF:-1 tvg-id="info-tudn" tvg-logo="https://golpormexico.org/wp-content/themes/gxm/images/footer/tudn-logo.png" group-title="⚽ Deportes",Info TUDN
+http://iptvgo.cc/live/Will1/Will1/688650.m3u8
+#EXTINF:-1 tvg-id="cbs-sports-golazo-network-sd" tvg-logo="https://logo.m3uassets.com/cbssportsgolazonetwork.png" group-title="⚽ Deportes",CBS Sports GOLAZO Network SD
+http://iptvgo.cc/live/Will1/Will1/725237.m3u8
+#EXTINF:-1 tvg-id="futv-sd" tvg-logo="https://logo.m3uassets.com/futv.png" group-title="⚽ Deportes",Futv SD
+http://iptvgo.cc/live/Will1/Will1/725226.m3u8
+#EXTINF:-1 tvg-id="futv-tv-opc-2-sd" tvg-logo="https://logo.m3uassets.com/futv.png" group-title="⚽ Deportes",Futv TV OPC. 2* SD
+http://iptvgo.cc/live/Will1/Will1/725225.m3u8
+#EXTINF:-1 tvg-id="all-sports-br-sd" tvg-logo="https://logo.m3uassets.com/allsports.png" group-title="⚽ Deportes",ALL Sports (BR) SD
+http://iptvgo.cc/live/Will1/Will1/725238.m3u8
+#EXTINF:-1 tvg-id="cdf-premium-sd" tvg-logo="https://logo.m3uassets.com/cdfpremium.png" group-title="⚽ Deportes",CDF Premium SD
+http://iptvgo.cc/live/Will1/Will1/725236.m3u8
+#EXTINF:-1 tvg-id="ecdf-sd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b3/Logo_CDF-TURNER_2019.png" group-title="⚽ Deportes",ECDF SD
+http://iptvgo.cc/live/Will1/Will1/725232.m3u8
+#EXTINF:-1 tvg-id="dazn-la-liga-3-sd" tvg-logo="https://logo.m3uassets.com/daznlaliga3.png" group-title="⚽ Deportes",DAZN La Liga 3 SD
+http://iptvgo.cc/live/Will1/Will1/663619.m3u8
+#EXTINF:-1 tvg-id="dazn-la-liga-4-sd" tvg-logo="https://logo.m3uassets.com/daznlaliga4.png" group-title="⚽ Deportes",DAZN La Liga 4 SD
+http://iptvgo.cc/live/Will1/Will1/663618.m3u8
+#EXTINF:-1 tvg-id="dazn-la-liga-5-sd" tvg-logo="https://logo.m3uassets.com/daznlaliga5.png" group-title="⚽ Deportes",DAZN La Liga 5 SD
+http://iptvgo.cc/live/Will1/Will1/663617.m3u8
+
+# --- 🧸 Infantil ---
+#EXTINF:-1 tvg-id="cartoon-network-mx-uhd" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="🧸 Infantil",Cartoon Network MX UHD
+http://iptvgo.cc/live/Will1/Will1/716626.m3u8
+#EXTINF:-1 tvg-id="cartoon-network-uhd" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="🧸 Infantil",Cartoon Network UHD
+http://iptvgo.cc/live/Will1/Will1/269001.m3u8
+#EXTINF:-1 tvg-id="disney-channel-uhd" tvg-logo="https://logo.m3uassets.com/disneychannel.png" group-title="🧸 Infantil",Disney channel UHD
+http://iptvgo.cc/live/Will1/Will1/268987.m3u8
+#EXTINF:-1 tvg-id="nick-jr-uhd" tvg-logo="https://logo.m3uassets.com/nickjr.png" group-title="🧸 Infantil",Nick JR UHD
+http://iptvgo.cc/live/Will1/Will1/268917.m3u8
+#EXTINF:-1 tvg-id="nickelodeon-uhd" tvg-logo="https://logo.m3uassets.com/nickelodeon.png" group-title="🧸 Infantil",Nickelodeon UHD
+http://iptvgo.cc/live/Will1/Will1/268916.m3u8
+#EXTINF:-1 tvg-id="disney-jr-uhd" tvg-logo="https://logo.m3uassets.com/disneyjr.png" group-title="🧸 Infantil",Disney JR UHD
+http://iptvgo.cc/live/Will1/Will1/268986.m3u8
+#EXTINF:-1 tvg-id="disney-xd-uhd" tvg-logo="https://logo.m3uassets.com/disneyxd.png" group-title="🧸 Infantil",Disney XD UHD
+http://iptvgo.cc/live/Will1/Will1/268985.m3u8
+#EXTINF:-1 tvg-id="discovery-kids-fhd" tvg-logo="https://logo.m3uassets.com/discoverykids.png" group-title="🧸 Infantil",Discovery Kids FHD
+http://iptvgo.cc/live/Will1/Will1/716624.m3u8
+#EXTINF:-1 tvg-id="us-happykids-fhd-stv" tvg-logo="https://logo.m3uassets.com/happykids.png" group-title="🧸 Infantil",[US] HAPPYKIDS FHD [sTV+]
+http://iptvgo.cc/live/Will1/Will1/623240.m3u8
+#EXTINF:-1 tvg-id="kidoodle-tv-fhd-plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/785ee254-61da-47ed-a734-6f00be0444fb/Kidoodle.TV_Channel_Logo1500x1000rdx.png" group-title="🧸 Infantil",Kidoodle TV FHD ▪PLEx▪
+http://iptvgo.cc/live/Will1/Will1/622246.m3u8
+#EXTINF:-1 tvg-id="disney-junior-hd" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/48/DisneyJr3Dver.png" group-title="🧸 Infantil",Disney Junior HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/287.m3u8
+#EXTINF:-1 tvg-id="discovery-kids-hd-arg" tvg-logo="https://logo.m3uassets.com/discoverykids.png" group-title="🧸 Infantil",Discovery Kids HD ARG
+http://iptvgo.cc/live/Will1/Will1/670977.m3u8
+#EXTINF:-1 tvg-id="babyfirst-hd-mx" tvg-logo="https://logo.m3uassets.com/babyfirst.png" group-title="🧸 Infantil",Babyfirst HD MX
+http://iptvgo.cc/live/Will1/Will1/716627.m3u8
+#EXTINF:-1 tvg-id="cartoonito-hd-mx" tvg-logo="https://logo.m3uassets.com/cartoonito.png" group-title="🧸 Infantil",Cartoonito HD MX
+http://iptvgo.cc/live/Will1/Will1/716625.m3u8
+#EXTINF:-1 tvg-id="disney-channel-mx-hd" tvg-logo="https://logo.m3uassets.com/disneychannel.png" group-title="🧸 Infantil",Disney Channel MX HD
+http://iptvgo.cc/live/Will1/Will1/716623.m3u8
+#EXTINF:-1 tvg-id="tooncast-hd-mx" tvg-logo="https://logo.m3uassets.com/tooncast.png" group-title="🧸 Infantil",Tooncast HD MX
+http://iptvgo.cc/live/Will1/Will1/716614.m3u8
+#EXTINF:-1 tvg-id="nick-hd-arg" tvg-logo="https://logo.m3uassets.com/nickat.png" group-title="🧸 Infantil",Nick HD ARG
+http://iptvgo.cc/live/Will1/Will1/670976.m3u8
+#EXTINF:-1 tvg-id="cntv-infantil-hd" tvg-logo="" group-title="🧸 Infantil",Cntv Infantil (HD)
+http://iptvgo.cc/live/Will1/Will1/687986.m3u8
+#EXTINF:-1 tvg-id="us-kidoodle-tv-hd-stv" tvg-logo="https://logo.m3uassets.com/kidoodletv.png" group-title="🧸 Infantil",[US] KIDOODLE.TV HD [sTV+]
+http://iptvgo.cc/live/Will1/Will1/623233.m3u8
+#EXTINF:-1 tvg-id="bra-2-cartoonito-portuguese-brasil-hd" tvg-logo="https://logo.m3uassets.com/cartoonito.png" group-title="🧸 Infantil",BRA 2:Cartoonito (Portuguese) BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722405.m3u8
+#EXTINF:-1 tvg-id="bra-2-pluto-tv-nick-jr-club-hd" tvg-logo="https://logo.m3uassets.com/nickjrplutotv.png" group-title="🧸 Infantil",BRA 2:Pluto TV Nick Jr. Club (HD)
+http://iptvgo.cc/live/Will1/Will1/722232.m3u8
+#EXTINF:-1 tvg-id="bra-cartoon-network-brasil-hd" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="🧸 Infantil",BRA: CARTOON NETWORK BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722638.m3u8
+#EXTINF:-1 tvg-id="bra-cartoonito-brasil-hd" tvg-logo="https://logo.m3uassets.com/cartoonito.png" group-title="🧸 Infantil",BRA: CARTOONITO BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722641.m3u8
+#EXTINF:-1 tvg-id="bra-discovery-kids-brasil-hd" tvg-logo="https://logo.m3uassets.com/discoverykids.png" group-title="🧸 Infantil",BRA: DISCOVERY KIDS BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722629.m3u8
+#EXTINF:-1 tvg-id="bra-disney-channel-brasil-hd" tvg-logo="https://logo.m3uassets.com/disneychannelsw.png" group-title="🧸 Infantil",BRA: DISNEY CHANNEL BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722624.m3u8
+#EXTINF:-1 tvg-id="bra-disney-junior-brasil-hd" tvg-logo="https://logo.m3uassets.com/disneyjuniorrs.png" group-title="🧸 Infantil",BRA: DISNEY JUNIOR BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722623.m3u8
+#EXTINF:-1 tvg-id="bra-nat-geo-kids-brasil-hd" tvg-logo="https://logo.m3uassets.com/natgeokids.png" group-title="🧸 Infantil",BRA: NAT GEO KIDS BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722595.m3u8
+#EXTINF:-1 tvg-id="bra-nick-jr-brasil-hd" tvg-logo="https://logo.m3uassets.com/nickjrrs.png" group-title="🧸 Infantil",BRA: NICK JR BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722592.m3u8
+#EXTINF:-1 tvg-id="bra-nickelodeon-brasil-hd" tvg-logo="https://logo.m3uassets.com/nickelodeon.png" group-title="🧸 Infantil",BRA: NICKELODEON BRAsIL HD
+http://iptvgo.cc/live/Will1/Will1/722591.m3u8
+#EXTINF:-1 tvg-id="bra-tooncast-hd" tvg-logo="https://logo.m3uassets.com/tooncast.png" group-title="🧸 Infantil",BRA: Tooncast HD
+http://iptvgo.cc/live/Will1/Will1/722561.m3u8
+#EXTINF:-1 tvg-id="baby-tv" tvg-logo="https://logo.m3uassets.com/babytv.png" group-title="🧸 Infantil",Baby TV
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/79.m3u8
+#EXTINF:-1 tvg-id="cartoonito" tvg-logo="https://logo.m3uassets.com/cartoonito.png" group-title="🧸 Infantil",Cartoonito
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/134.m3u8
+#EXTINF:-1 tvg-id="tooncast" tvg-logo="https://logo.m3uassets.com/tooncast.png" group-title="🧸 Infantil",Tooncast
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/941.m3u8
+#EXTINF:-1 tvg-id="nicktoons" tvg-logo="https://logo.m3uassets.com/nicktoons.png" group-title="🧸 Infantil",Nicktoons
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/735.m3u8
+#EXTINF:-1 tvg-id="nat-geo-kids" tvg-logo="https://logo.m3uassets.com/natgeokids.png" group-title="🧸 Infantil",NAT GEO Kids
+http://iptvgo.cc/live/Will1/Will1/671027.m3u8
+#EXTINF:-1 tvg-id="baby-first" tvg-logo="https://logo.m3uassets.com/babyfirst.png" group-title="🧸 Infantil",Baby First
+http://iptvgo.cc/live/Will1/Will1/303913.m3u8
+#EXTINF:-1 tvg-id="nickjr" tvg-logo="https://logo.m3uassets.com/nickjr.png" group-title="🧸 Infantil",NickJR
+http://iptvgo.cc/live/Will1/Will1/303819.m3u8
+#EXTINF:-1 tvg-id="universal-kids" tvg-logo="https://logo.m3uassets.com/universalkids.png" group-title="🧸 Infantil",Universal Kids
+http://iptvgo.cc/live/Will1/Will1/303520.m3u8
+#EXTINF:-1 tvg-id="disney-jr-mx" tvg-logo="https://logo.m3uassets.com/disneyjr.png" group-title="🧸 Infantil",Disney JR. MX
+http://iptvgo.cc/live/Will1/Will1/716622.m3u8
+#EXTINF:-1 tvg-id="disney-xd-mx" tvg-logo="https://logo.m3uassets.com/disneyxd.png" group-title="🧸 Infantil",Disney XD MX
+http://iptvgo.cc/live/Will1/Will1/716620.m3u8
+#EXTINF:-1 tvg-id="happykids" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300017XX_20260421T140549SQUARE.png" group-title="🧸 Infantil",HappyKids
+http://iptvgo.cc/live/Will1/Will1/829291.m3u8
+#EXTINF:-1 tvg-id="kidoodle-tv" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ34000122Z_20260421T141102SQUARE.png" group-title="🧸 Infantil",Kidoodle.TV
+http://iptvgo.cc/live/Will1/Will1/829292.m3u8
+#EXTINF:-1 tvg-id="alf" tvg-logo="" group-title="🧸 Infantil",Alf
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/28.m3u8
+#EXTINF:-1 tvg-id="bob-esponja" tvg-logo="" group-title="🧸 Infantil",Bob Esponja
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/96.m3u8
+#EXTINF:-1 tvg-id="calabozos-y-dragones" tvg-logo="" group-title="🧸 Infantil",Calabozos y Dragones
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/103.m3u8
+#EXTINF:-1 tvg-id="coraje-el-perro-cobarde" tvg-logo="" group-title="🧸 Infantil",Coraje el Perro Cobarde
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/223.m3u8
+#EXTINF:-1 tvg-id="dinosaurios" tvg-logo="" group-title="🧸 Infantil",Dinosaurios
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/244.m3u8
+#EXTINF:-1 tvg-id="doug" tvg-logo="" group-title="🧸 Infantil",Doug
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/298.m3u8
+#EXTINF:-1 tvg-id="edd-y-eddy" tvg-logo="" group-title="🧸 Infantil",Edd y Eddy
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/339.m3u8
+#EXTINF:-1 tvg-id="el-gallo-claudio" tvg-logo="" group-title="🧸 Infantil",El Gallo Claudio
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/347.m3u8
+#EXTINF:-1 tvg-id="el-pajaro-loco" tvg-logo="" group-title="🧸 Infantil",El Pájaro Loco
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/355.m3u8
+#EXTINF:-1 tvg-id="el-pato-darkwing" tvg-logo="" group-title="🧸 Infantil",El Pato Darkwing
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/356.m3u8
+#EXTINF:-1 tvg-id="garfield" tvg-logo="" group-title="🧸 Infantil",Garfield
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/486.m3u8
+#EXTINF:-1 tvg-id="hercules" tvg-logo="" group-title="🧸 Infantil",Hércules
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/550.m3u8
+#EXTINF:-1 tvg-id="hey-arnold" tvg-logo="" group-title="🧸 Infantil",Hey Arnold
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/551.m3u8
+#EXTINF:-1 tvg-id="la-casa-de-los-dibujos" tvg-logo="" group-title="🧸 Infantil",La Casa de los Dibujos
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/590.m3u8
+#EXTINF:-1 tvg-id="la-pantera-rosa" tvg-logo="" group-title="🧸 Infantil",La Pantera Rosa
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/597.m3u8
+#EXTINF:-1 tvg-id="las-aventuras-de-tom-sawyer" tvg-logo="" group-title="🧸 Infantil",Las Aventuras de Tom Sawyer
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/607.m3u8
+#EXTINF:-1 tvg-id="las-chicas-superpoderosas" tvg-logo="" group-title="🧸 Infantil",Las Chicas Superpoderosas
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/608.m3u8
+#EXTINF:-1 tvg-id="looney-tunes" tvg-logo="" group-title="🧸 Infantil",Looney Tunes
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/618.m3u8
+#EXTINF:-1 tvg-id="los-picapiedras" tvg-logo="" group-title="🧸 Infantil",Los Picapiedras
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/625.m3u8
+#EXTINF:-1 tvg-id="los-pinguinos-de-madagascar" tvg-logo="" group-title="🧸 Infantil",Los Pingüinos de Madagascar
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/626.m3u8
+#EXTINF:-1 tvg-id="los-pitufos" tvg-logo="" group-title="🧸 Infantil",Los Pitufos
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/627.m3u8
+#EXTINF:-1 tvg-id="patoaventuras" tvg-logo="" group-title="🧸 Infantil",Patoaventuras
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/758.m3u8
+#EXTINF:-1 tvg-id="peppa-pig" tvg-logo="" group-title="🧸 Infantil",Peppa Pig
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/760.m3u8
+#EXTINF:-1 tvg-id="pinky-y-cerebro" tvg-logo="" group-title="🧸 Infantil",Pinky y Cerebro
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/771.m3u8
+#EXTINF:-1 tvg-id="plim-plim-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/infantil/CHplimplim.png" group-title="🧸 Infantil",Plim Plim TV
+http://45.70.168.162:12316/play/a02a/index.m3u8
+#EXTINF:-1 tvg-id="rugrats" tvg-logo="" group-title="🧸 Infantil",Rugrats
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/797.m3u8
+#EXTINF:-1 tvg-id="rugrats-crecidos" tvg-logo="" group-title="🧸 Infantil",Rugrats Crecidos
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/798.m3u8
+#EXTINF:-1 tvg-id="scooby-doo" tvg-logo="" group-title="🧸 Infantil",Scooby-Doo
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/804.m3u8
+#EXTINF:-1 tvg-id="tom-y-jerry" tvg-logo="" group-title="🧸 Infantil",Tom y Jerry
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/940.m3u8
+#EXTINF:-1 tvg-id="trollhunters" tvg-logo="" group-title="🧸 Infantil",Trollhunters
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/945.m3u8
+#EXTINF:-1 tvg-id="xtrema-cartoons" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/infantil/CHxtremacartoons.png" group-title="🧸 Infantil",Xtrema Cartoons
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-id="yogui" tvg-logo="" group-title="🧸 Infantil",Yogui
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1051.m3u8
+#EXTINF:-1 tvg-id="cartoon-netwoork" tvg-logo="https://logo.m3uassets.com/cacartoonnetwork.png" group-title="🧸 Infantil",Cartoon Netwoork
+http://iptvgo.cc/live/Will1/Will1/303902.m3u8
+#EXTINF:-1 tvg-id="disney" tvg-logo="https://logo.m3uassets.com/disney.png" group-title="🧸 Infantil",Disney
+http://iptvgo.cc/live/Will1/Will1/303646.m3u8
+#EXTINF:-1 tvg-id="nick" tvg-logo="https://logo.m3uassets.com/nick.png" group-title="🧸 Infantil",NICK
+http://iptvgo.cc/live/Will1/Will1/303555.m3u8
+#EXTINF:-1 tvg-id="ca-cartoon-network-east" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="🧸 Infantil",CA Cartoon Network East
+http://iptvgo.cc/live/Will1/Will1/3859.m3u8
+#EXTINF:-1 tvg-id="ca-cartoon-network-west" tvg-logo="http://vod-logo.net/photos/eaab237a19b9ced036c9559fb8bb9179.png" group-title="🧸 Infantil",CA Cartoon Network West
+http://iptvgo.cc/live/Will1/Will1/3860.m3u8
+#EXTINF:-1 tvg-id="ca-disney-channel" tvg-logo="https://logo.m3uassets.com/disneychannel.png" group-title="🧸 Infantil",CA Disney Channel
+http://iptvgo.cc/live/Will1/Will1/3767.m3u8
+#EXTINF:-1 tvg-id="ca-disney-junior" tvg-logo="https://logo.m3uassets.com/disneyjr.png" group-title="🧸 Infantil",CA Disney Junior
+http://iptvgo.cc/live/Will1/Will1/3766.m3u8
+#EXTINF:-1 tvg-id="cartoon-network-west" tvg-logo="https://logo.m3uassets.com/cartoonnetworkwest.png" group-title="🧸 Infantil",Cartoon Network West
+http://iptvgo.cc/live/Will1/Will1/1173.m3u8
+#EXTINF:-1 tvg-id="disney-channel-west" tvg-logo="https://logo.m3uassets.com/disneychannelwest.png" group-title="🧸 Infantil",Disney Channel West
+http://iptvgo.cc/live/Will1/Will1/1171.m3u8
+#EXTINF:-1 tvg-id="disney-junior-west" tvg-logo="https://logo.m3uassets.com/disneyjuniorwest.png" group-title="🧸 Infantil",Disney Junior West
+http://iptvgo.cc/live/Will1/Will1/1169.m3u8
+#EXTINF:-1 tvg-id="disney-xd-west" tvg-logo="https://logo.m3uassets.com/disneyxdwest.png" group-title="🧸 Infantil",Disney XD West
+http://iptvgo.cc/live/Will1/Will1/1167.m3u8
+#EXTINF:-1 tvg-id="nick-jr-west" tvg-logo="https://logo.m3uassets.com/nickjrwest.png" group-title="🧸 Infantil",Nick Jr West
+http://iptvgo.cc/live/Will1/Will1/1165.m3u8
+#EXTINF:-1 tvg-id="nickelodeon-west" tvg-logo="https://logo.m3uassets.com/nickelodeonwest.png" group-title="🧸 Infantil",Nickelodeon West
+http://iptvgo.cc/live/Will1/Will1/1161.m3u8
+#EXTINF:-1 tvg-id="nicktoons-west" tvg-logo="https://logo.m3uassets.com/nicktoonswest.png" group-title="🧸 Infantil",Nicktoons West
+http://iptvgo.cc/live/Will1/Will1/1163.m3u8
+#EXTINF:-1 tvg-id="bra-2-cartoon-network-portuguese" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="🧸 Infantil",BRA 2:Cartoon Network (Portuguese)
+http://iptvgo.cc/live/Will1/Will1/722404.m3u8
+#EXTINF:-1 tvg-id="johnny-bravo" tvg-logo="" group-title="🧸 Infantil",Johnny Bravo
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/584.m3u8
+#EXTINF:-1 tvg-id="nicktoons-mx-sd" tvg-logo="https://logo.iptveditor.com/nicktoons.png" group-title="🧸 Infantil",Nicktoons MX SD
+http://iptvgo.cc/live/Will1/Will1/716615.m3u8
+#EXTINF:-1 tvg-id="opinion-sur-ninos-sdt" tvg-logo="https://logo.m3uassets.com/opinionsur.png" group-title="🧸 Infantil",Opinión SUR Niños (SDT)
+http://iptvgo.cc/live/Will1/Will1/688034.m3u8
+#EXTINF:-1 tvg-id="kids90-music-sdt" tvg-logo="" group-title="🧸 Infantil",Kids90 & Music (SDT)
+http://iptvgo.cc/live/Will1/Will1/687995.m3u8
+
+# --- 🗣️ TV hispana / Telemundo ---
+#EXTINF:-1 tvg-id="estrella-news-uhd" tvg-logo="https://logo.m3uassets.com/estrellanews.png" group-title="🗣️ TV hispana / Telemundo",Estrella News UHD
+http://iptvgo.cc/live/Will1/Will1/716795.m3u8
+#EXTINF:-1 tvg-id="foro-tv-uhd" tvg-logo="https://logo.m3uassets.com/forotv.png" group-title="🗣️ TV hispana / Telemundo",Foro TV UHD
+http://iptvgo.cc/live/Will1/Will1/716865.m3u8
+#EXTINF:-1 tvg-id="las-estrellas-uhd" tvg-logo="https://logo.m3uassets.com/lasestrellas.png" group-title="🗣️ TV hispana / Telemundo",Las Estrellas UHD
+http://iptvgo.cc/live/Will1/Will1/716860.m3u8
+#EXTINF:-1 tvg-id="azteca-uno-uhd" tvg-logo="https://logo.m3uassets.com/aztecauno.png" group-title="🗣️ TV hispana / Telemundo",Azteca Uno UHD
+http://iptvgo.cc/live/Will1/Will1/716871.m3u8
+#EXTINF:-1 tvg-id="meganoticias-fhd" tvg-logo="https://logo.m3uassets.com/meganoticias.png" group-title="🗣️ TV hispana / Telemundo",Meganoticias (FHD)
+http://iptvgo.cc/live/Will1/Will1/687980.m3u8
+#EXTINF:-1 tvg-id="telefe-noticias-hd" tvg-logo="https://logo.m3uassets.com/telefenoticias.png" group-title="🗣️ TV hispana / Telemundo",Telefe Noticias HD
+http://iptvgo.cc/live/Will1/Will1/671005.m3u8
+#EXTINF:-1 tvg-id="telefe-hd" tvg-logo="https://logo.m3uassets.com/telefe.png" group-title="🗣️ TV hispana / Telemundo",Telefe HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1172.m3u8
+#EXTINF:-1 tvg-id="caracol-internacional-hd" tvg-logo="https://logo.m3uassets.com/caracolinternacional.png" group-title="🗣️ TV hispana / Telemundo",Caracol Internacional HD
+http://iptvgo.cc/live/Will1/Will1/687908.m3u8
+#EXTINF:-1 tvg-id="rcn-novelas-hd" tvg-logo="https://logo.m3uassets.com/rcnnovelas.png" group-title="🗣️ TV hispana / Telemundo",RCN Novelas HD
+http://iptvgo.cc/live/Will1/Will1/687904.m3u8
+#EXTINF:-1 tvg-id="azteca-uno-internacional-hd" tvg-logo="https://logo.m3uassets.com/aztecainternacional.png" group-title="🗣️ TV hispana / Telemundo",Azteca UNO Internacional (HD)
+http://iptvgo.cc/live/Will1/Will1/716872.m3u8
+#EXTINF:-1 tvg-id="las-estrellas-2-horas-hd" tvg-logo="https://logo.m3uassets.com/lasestrellas2horas.png" group-title="🗣️ TV hispana / Telemundo",Las Estrellas - 2 horas HD
+http://iptvgo.cc/live/Will1/Will1/716863.m3u8
+#EXTINF:-1 tvg-id="canela-tv-hd" tvg-logo="https://logo.m3uassets.com/canelatv.png" group-title="🗣️ TV hispana / Telemundo",Canela TV HD
+http://iptvgo.cc/live/Will1/Will1/683442.m3u8
+#EXTINF:-1 tvg-id="tve-hd" tvg-logo="" group-title="🗣️ TV hispana / Telemundo",TVE HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/968.m3u8
+#EXTINF:-1 tvg-id="telefuturo-hd" tvg-logo="https://logo.m3uassets.com/telefuturo.png" group-title="🗣️ TV hispana / Telemundo",Telefuturo HD
+http://iptvgo.cc/live/Will1/Will1/688142.m3u8
+#EXTINF:-1 tvg-id="tvenlinea-cuzco-hd" tvg-logo="https://logo.m3uassets.com/tvenlinea.png" group-title="🗣️ TV hispana / Telemundo",TVenLinea (Cuzco) HD
+http://iptvgo.cc/live/Will1/Will1/688276.m3u8
+#EXTINF:-1 tvg-id="estrella-tv-miami-hd" tvg-logo="https://logo.m3uassets.com/estrellatv.png" group-title="🗣️ TV hispana / Telemundo",ESTRELLA TV Miami HD
+http://iptvgo.cc/live/Will1/Will1/688573.m3u8
+#EXTINF:-1 tvg-id="tves-hd" tvg-logo="https://logo.m3uassets.com/tves.png" group-title="🗣️ TV hispana / Telemundo",Tves HD
+http://iptvgo.cc/live/Will1/Will1/688472.m3u8
+#EXTINF:-1 tvg-id="telefe-internacional" tvg-logo="" group-title="🗣️ TV hispana / Telemundo",Telefe Internacional
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1166.m3u8
+#EXTINF:-1 tvg-id="telemundo" tvg-logo="https://logo.m3uassets.com/telemundo.png" group-title="🗣️ TV hispana / Telemundo",Telemundo
+http://iptvgo.cc/live/Will1/Will1/280165.m3u8
+#EXTINF:-1 tvg-id="azteca-internacional" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHaztecalnternacionalmexico.png" group-title="🗣️ TV hispana / Telemundo",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun_360p.m3u8
+#EXTINF:-1 tvg-id="estrella-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHestrellatvmexico.png" group-title="🗣️ TV hispana / Telemundo",Estrella TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="star-tve" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHstartvespaña.png" group-title="🗣️ TV hispana / Telemundo",Star TVE
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_720.m3u8
+#EXTINF:-1 tvg-id="startve" tvg-logo="" group-title="🗣️ TV hispana / Telemundo",StarTVE
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/838.m3u8
+#EXTINF:-1 tvg-id="telefuturo-23" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/LogoTFFlat.png" group-title="🗣️ TV hispana / Telemundo",Telefuturo 23
+http://iptvgo.cc/live/Will1/Will1/688637.m3u8
+#EXTINF:-1 tvg-id="latin-estrella-news" tvg-logo="https://logo.m3uassets.com/estrellanews.png" group-title="🗣️ TV hispana / Telemundo",Latin Estrella News
+http://iptvgo.cc/live/Will1/Will1/707026.m3u8
+#EXTINF:-1 tvg-id="latin-meganoticias" tvg-logo="https://logowik.com/content/uploads/images/meganoticias7444.logowik.com.webp" group-title="🗣️ TV hispana / Telemundo",Latin Meganoticias
+http://iptvgo.cc/live/Will1/Will1/707053.m3u8
+#EXTINF:-1 tvg-id="telefuturo-sd-do-c" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/LogoTFFlat.png" group-title="🗣️ TV hispana / Telemundo",Telefuturo SD DO (c)
+http://iptvgo.cc/live/Will1/Will1/688609.m3u8
